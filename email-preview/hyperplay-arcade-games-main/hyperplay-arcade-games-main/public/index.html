@@ -1,0 +1,893 @@
+<!doctype html>
+<html lang="en" class="app-booting">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <!-- Google Search Console verification -->
+  <meta name="google-site-verification" content="Ioyy0wuWVACsb-E0RJWe9kAVBpw3MGUM7DYT8U9zM-4" />
+  <!-- Google Tag Manager / Analytics -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-5QLJ2FK2');</script>
+  <!-- Adsterra Popunder (all public pages, never on admin) -->
+  <script data-cfasync="false" src="https://abscloud.org/1/b9a91e1f34efdbca1214b896eab486d7"></script>
+  <meta name="theme-color" content="#171a28" />
+  <script>document.documentElement.dataset.appBootStarted=String(performance.now());</script>
+  <meta name="description" content="HyperPlay-Arcade is a game hub for discovering arcade games and community features." />
+  <meta name="keywords" content="" />
+  <link id="canonicalUrl" rel="canonical" href="/" />
+  <meta property="og:title" content="HyperPlay-Arcade — Games Lobby" />
+  <meta property="og:description" content="Explore the HyperPlay-Arcade game library." />
+  <base href="/" />
+  <title>HyperPlay-Arcade — Games Lobby</title>
+  <link rel="stylesheet" href="styles.css?v=referral-20261214" />
+  <script defer src="config.js"></script>
+  <script defer src="ads.js?v=ads-20261215"></script>
+  <script defer src="qr.js"></script>
+  <script defer src="storage-bridge.js"></script>
+  <script defer src="app.js?v=referral-20261214"></script>
+</head>
+<body>
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5QLJ2FK2" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <div class="app-boot-screen" role="status" aria-live="polite">
+    <div class="app-boot-emblem" aria-hidden="true">
+      <span class="app-boot-orbit"></span>
+      <img class="app-boot-logo" src="/assets/hyperplay-arcade-icon.svg" alt="" />
+    </div>
+    <strong class="app-boot-brand">HyperPlay<span>-Arcade</span></strong>
+    <span class="app-boot-caption">Loading your lobby…</span>
+    <span class="app-boot-progress" aria-hidden="true"><i></i></span>
+  </div>
+  <svg class="svg-defs" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><symbol id="premiumDiamond" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="gemTop" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fbffff"/><stop offset=".52" stop-color="#b8f0ff"/><stop offset="1" stop-color="#75bdff"/></linearGradient>
+    <linearGradient id="gemLeft" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e6fbff"/><stop offset="1" stop-color="#7cd6ff"/></linearGradient>
+    <linearGradient id="gemRight" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#a6e9ff"/><stop offset="1" stop-color="#7565d9"/></linearGradient>
+    <linearGradient id="gemBase" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#51b5ee"/><stop offset=".5" stop-color="#a4e8f1"/><stop offset="1" stop-color="#7569dc"/></linearGradient>
+  </defs>
+  <path d="M15 7h34l12 16-29 35L3 23 15 7Z" fill="#151d31" stroke="#eefbff" stroke-width="1.6" stroke-linejoin="round"/>
+  <path d="m15 7-12 16h16l8-16H15Z" fill="url(#gemTop)"/>
+  <path d="m27 7-8 16h26L37 7H27Z" fill="#dcf8ff"/>
+  <path d="m37 7 8 16h16L49 7H37Z" fill="url(#gemRight)"/>
+  <path d="M3 23h16l13 35L3 23Z" fill="url(#gemLeft)"/>
+  <path d="M19 23h26L32 58 19 23Z" fill="url(#gemBase)"/>
+  <path d="M45 23h16L32 58l13-35Z" fill="#6e65cf"/>
+  <path d="M5 22.5h54" stroke="#f7feff" stroke-opacity=".9" stroke-width="1.4"/>
+  <path d="M16 9h29" stroke="#fff" stroke-opacity=".8" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="m48 4 1.4 3.4L53 9l-3.6 1.5L48 14l-1.4-3.5L43 9l3.6-1.6L48 4Z" fill="#fff"/>
+</symbol><symbol id="dieIcon" viewBox="0 0 24 24"><rect x="2.5" y="2.5" width="19" height="19" rx="4" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="7.5" cy="7.5" r="1.5" fill="currentColor"/><circle cx="16.5" cy="16.5" r="1.5" fill="currentColor"/><circle cx="12" cy="12" r="1.5" fill="currentColor"/><circle cx="16.5" cy="7.5" r="1.5" fill="currentColor"/><circle cx="7.5" cy="16.5" r="1.5" fill="currentColor"/></symbol></svg>
+
+  <main class="app-shell" id="app">
+    <header class="topbar">
+      <button class="mobile-menu icon-button" id="mobileMenu" aria-label="Open navigation" aria-expanded="false"><span class="hamburger"></span></button>
+      <a class="brand" href="/" aria-label="HyperPlay-Arcade home">
+        <img class="brand-logo" src="./assets/hyperplay-arcade-icon.svg" alt="">
+      </a>
+      <button class="icon-button search-trigger" id="focusSearch" aria-label="Focus search"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.5"/><path d="m16 16 4.2 4.2"/></svg></button>
+      <label class="search-box"><span class="sr-only">Search games</span><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.5"/><path d="m16 16 4.2 4.2"/></svg><input id="gameSearch" type="search" placeholder="Search game" autocomplete="off" /></label>
+      <button class="vip-button" data-category="VIP Club" aria-label="Open VIP Club"><span class="gem" aria-hidden="true"><svg class="diamond-svg"><use href="#premiumDiamond"></use></svg></span><span>VIP CLUB</span><span class="vip-dot"></span></button>
+      <nav class="top-links" aria-label="Main sections"><button class="top-link" data-nav="Favorites"><span>♥</span> Favorites</button></nav>
+      <div class="header-spacer"></div>
+      <div class="socials" aria-label="Social links"><button title="Music">♫</button><button title="Twitter">𝕏</button><button title="YouTube">▶</button></div>
+      <button class="balance" id="balanceButton" aria-label="100 diamonds — open wallet" title="Open Withdrawal Wallet"><svg class="diamond-svg balance-diamond" aria-hidden="true"><use href="#premiumDiamond"></use></svg><b id="balanceDisplay">100</b></button>
+      <button class="deposit-button" id="depositButton" type="button" aria-label="Open diamond packs in VIP Club"><span>＋</span> Deposit</button>
+      <button class="avatar-button" id="profileButton" data-category="Profile" aria-label="Sign in or open your profile"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M4.5 20c.7-3.7 3.2-5.6 7.5-5.6s6.8 1.9 7.5 5.6"/></svg><span id="avatarInitials" hidden></span><img id="avatarRewardImage" src="assets/challenge-avatars/avatar-starter.webp" alt="" hidden /><i id="headerOnlineDot" class="avatar-online-dot" aria-label="Online"></i></button>
+      <button class="icon-button notification" id="notificationButton" aria-label="Notifications" title="Open latest news" data-open-news><svg viewBox="0 0 24 24"><path d="M18 9a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/></svg><i id="notificationUnread" hidden></i></button>
+      <button class="icon-button signout" id="logoutButton" type="button" aria-label="Log out" title="Log out" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 17l5-5-5-5M15 12H3M14 3h6a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1h-6"/></svg></button>
+    </header>
+
+    <div class="workspace">
+      <aside class="sidebar" id="sidebar" aria-label="Games navigation">
+        <div class="mobile-sidebar-head"><span>Browse</span><button class="icon-button close-menu" id="closeMenu" aria-label="Close navigation">×</button></div>
+        <button class="side-link selected" data-category="All games"><span class="side-icon crossed">⚔</span><span>Home</span></button>
+        <button class="side-link" data-category="Games" aria-controls="gamesView"><span class="side-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><path d="M14 14h7v7h-7zM16 17.5h3"/></svg></span><span>Games</span></button>
+        <button class="side-link" data-category="Refer & Earn" aria-controls="referView"><span class="side-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M16 20v-1.5a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4V20"/><circle cx="9.5" cy="7" r="3.5"/><path d="M17 11a3.5 3.5 0 1 0 0-7M17 14.5a4 4 0 0 1 4 4V20"/></svg></span><span>Refer &amp; Earn</span></button>
+        <button class="side-link" data-category="VIP Club"><span class="side-icon">◈</span><span>VIP Club</span></button>
+        <button class="side-link" data-category="Rank System" aria-controls="rankView"><span class="side-icon">◉</span><span>Rank System</span></button>
+        <button class="side-link" data-category="Profile" aria-controls="profileView"><span class="side-icon">◎</span><span>Profile</span></button>
+        <button class="side-link" data-category="Messages" aria-controls="messagesView" aria-label="Messages"><i class="notification-dot" id="messagesUnread" aria-hidden="true" hidden></i><span class="side-icon">✉</span><span>Messages</span></button>
+        <button class="side-link" data-category="News"><span class="side-icon">▤</span><span>News</span></button>
+        <button class="side-link" data-category="About Us" aria-controls="aboutView"><span class="side-icon about-side-icon" aria-hidden="true">ⓘ</span><span>About Us</span></button>
+        <div class="sidebar-bottom"><button class="side-link" data-category="Support" aria-controls="supportView"><span class="side-icon">☏</span><span>Support</span></button><a class="side-link" href="/sitemap"><span class="side-icon">☷</span><span>Game sitemap</span></a></div>
+      </aside>
+
+      <section class="main-content" id="mainContent" aria-live="polite">
+        <div class="hp-sponsor" data-size="320x50"></div>
+        <section class="home-view" id="homeView">
+          <div class="promo-grid" aria-label="Featured promotions">
+            <button class="promo-card promo-tall promo-daily" type="button" data-open-daily aria-label="Open Daily Battle">
+              <span class="promo-visual" aria-hidden="true"><img src="assets/promo-daily-art.png" alt="" /></span>
+              <span class="promo-arrow" aria-hidden="true">›</span>
+              <span class="promo-copy"><b>Daily Battle</b><small>Fight &amp; be the 1st of 1000</small></span>
+            </button>
+            <button class="promo-card promo-mini promo-vip" aria-label="Kika VIP Club — Welcome from rank 10" data-category="VIP Club">
+              <span class="promo-visual" aria-hidden="true"><img src="assets/bull_new_transparent2.png" alt="" /></span>
+              <span class="promo-arrow" aria-hidden="true">›</span>
+              <span class="promo-copy"><b>Kika VIP Club</b><small>Welcome from rank 10</small></span>
+            </button>
+            <button class="promo-card promo-mini promo-purple promo-originals" type="button" aria-label="Originals Battle — roll the dice for a chance to win; open VIP games" data-vip-games>
+              <span class="promo-visual" aria-hidden="true"><img src="assets/promo-art-originals.png" alt="" /></span>
+              <span class="promo-arrow" aria-hidden="true">›</span>
+              <span class="promo-copy"><b>Originals Battle</b><small>Roll the dice for a chance to win</small></span>
+            </button>
+            <button class="promo-card promo-mini promo-promotion" aria-label="Promotions — Open News" data-category="News">
+              <span class="promo-visual" aria-hidden="true"><img src="assets/promo-art-promotion.webp" alt="" /></span>
+              <span class="promo-arrow" aria-hidden="true">›</span>
+              <span class="promo-copy"><b>Promotions</b><small>Latest game updates</small></span>
+            </button>
+            <button class="promo-card promo-mini promo-drops" aria-label="Drops &amp; Wins — Open Games" data-category="Games">
+              <span class="promo-visual" aria-hidden="true"><img src="assets/promo-art-drops.webp" alt="" /></span>
+              <span class="promo-arrow" aria-hidden="true">›</span>
+              <span class="promo-copy"><b>Drops &amp; Wins</b><small>Arcade tournaments &amp; rewards</small></span>
+            </button>
+            <button class="promo-card promo-mini promo-referral" aria-label="Referral Program — earn 100 diamonds for each friend who joins" data-open-refer>
+              <span class="promo-visual" aria-hidden="true"><img src="assets/promo-art-referral.png" alt="" /></span>
+              <span class="promo-arrow" aria-hidden="true">›</span>
+              <span class="promo-copy"><b>Referral Program</b><small>Earn together with friends</small></span>
+            </button>
+            <button class="promo-card promo-mini promo-boxes" aria-label="Free Boxes — Open crypto boxes daily" data-category="VIP Club">
+              <span class="promo-visual" aria-hidden="true"><img src="assets/promo-art-boxes.png" alt="" /></span>
+              <span class="promo-arrow" aria-hidden="true">›</span>
+              <span class="promo-copy"><b>Free Boxes</b><small>Open crypto boxes daily!</small></span>
+            </button>
+            <button class="promo-card promo-tall promo-balance" aria-label="Withdrawals — review your withdrawal options" data-open-wallet>
+              <span class="promo-visual" aria-hidden="true"><img src="assets/promo-art-balance.png" alt="" /></span>
+              <span class="promo-arrow" aria-hidden="true">›</span>
+              <span class="promo-copy"><b>Withdrawals</b><small>Review withdrawal options</small></span>
+            </button>
+          </div>
+
+          <div class="hp-sponsor" data-size="300x250"></div>
+
+          <div id="managedHomeSections" aria-live="polite"></div>
+
+          <div class="game-section" id="popularSection">
+            <div class="section-heading"><h2><span class="heading-icon green">▣</span> Popular Games</h2><div class="section-actions"><button class="see-all" data-see-all="popular">See All</button><button class="carousel-btn" data-scroll="popularTrack" data-direction="left" aria-label="Previous popular games">‹</button><button class="carousel-btn next" data-scroll="popularTrack" data-direction="right" aria-label="Next popular games">›</button></div></div>
+            <div class="game-track" id="popularTrack" aria-label="Popular games"></div>
+          </div>
+
+          <div class="game-section playing-section" id="playingSection">
+            <div class="section-heading"><h2><span class="heading-icon green">✥</span> Playing Right Now</h2><div class="section-actions"><button class="see-all" data-see-all="playing">See All</button><button class="carousel-btn" data-scroll="playingTrack" data-direction="left" aria-label="Previous games">‹</button><button class="carousel-btn next" data-scroll="playingTrack" data-direction="right" aria-label="Next games">›</button></div></div>
+            <div class="game-track" id="playingTrack" aria-label="Games being played now"></div>
+          </div>
+
+          <section class="bets-section">
+            <div class="bet-tabs" role="tablist" aria-label="Top player activity"><button class="bet-tab active" role="tab" aria-selected="true">Live Top Rank</button></div>
+            <div class="bets-table-wrap"><table class="bets-table"><thead><tr><th>Rank</th><th>Player</th><th>Game</th><th>Challenge</th><th>Rank points</th><th>Time</th></tr></thead><tbody id="betRows"></tbody></table></div><nav class="leaderboard-pagination" id="liveRankPagination" aria-label="Live top rank pages" hidden></nav>
+          </section>
+        </section>
+
+        <section class="games-view" id="gamesView" aria-labelledby="gamesTitle" hidden>
+          <header class="games-hero">
+            <div class="games-hero-copy">
+              <span class="games-eyebrow" id="gamesEyebrow"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg> HyperPlay-Arcade GAME LIBRARY</span>
+              <h1 id="gamesTitle">Find your next<br /><span>favorite game.</span></h1>
+              <p id="gamesDescription">Explore the full collection, discover a new favorite, and jump straight into the action.</p>
+              <div class="games-hero-stats"><span><b id="gamesTotalCount">24</b> <span id="gamesStatsLabel">games to explore</span></span><i></i><span id="gamesStatsNote">Fresh picks added to the mix</span></div>
+            </div>
+            <div class="games-hero-art" aria-hidden="true">
+              <div class="games-art-glow"></div>
+              <div class="games-art-card games-art-back"><img src="assets/dinopolis.webp" alt="" /></div>
+              <div class="games-art-card games-art-left"><img src="assets/cycle-luck.webp" alt="" /></div>
+              <div class="games-art-card games-art-main"><img src="assets/magmas.webp" alt="" /></div>
+              <div class="games-art-card games-art-right"><img src="assets/blessed-flame.webp" alt="" /></div>
+              <span class="games-art-label"><svg viewBox="0 0 24 24"><path d="m12 3 1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8L12 3Zm7 11 .9 2.1L22 17l-2.1.9L19 20l-.9-2.1L16 17l2.1-.9L19 14Z"/></svg> PICK YOUR NEXT PLAY</span>
+            </div>
+          </header>
+          <div class="games-toolbar" id="gamesToolbar">
+            <div class="games-categories" role="group" aria-label="Filter games">
+              <button class="games-category active" type="button" data-catalog-filter="all" aria-pressed="true">All games <span id="allGamesCount">24</span></button>
+              <button class="games-category" type="button" data-catalog-filter="popular" aria-pressed="false">Popular</button>
+              <button class="games-category" type="button" data-catalog-filter="playing" aria-pressed="false">Playing now</button>
+              <button class="games-category" type="button" data-catalog-filter="new" aria-pressed="false">New</button>
+              <button class="games-category" type="button" data-catalog-filter="slots" aria-pressed="false">Arcade games</button>
+              <button class="games-category" type="button" data-catalog-filter="pragmatic" aria-pressed="false">Pragmatic Play</button>
+              <button class="games-category" type="button" data-catalog-filter="evoplay" aria-pressed="false">Evoplay</button>
+              <button class="games-category" type="button" data-catalog-filter="other" aria-pressed="false">More providers</button>
+            </div>
+            <label class="games-search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.5"/><path d="m16 16 4.2 4.2"/></svg><span class="sr-only">Search all games</span><input id="catalogSearch" type="search" placeholder="Search all games" autocomplete="off" /></label>
+          </div>
+          <div class="games-results-heading"><div><span class="games-results-kicker" id="gamesResultsKicker">THE FULL COLLECTION</span><h2 id="catalogHeading">All games</h2></div><span class="games-result-count"><b id="catalogResultCount">24</b> titles</span></div>
+          <div class="games-grid" id="catalogGrid" aria-live="polite"></div>
+          <nav class="catalog-pagination" id="catalogPagination" aria-label="Game pages" hidden><button type="button" id="catalogPrevious" data-catalog-page="previous" aria-label="Previous games">← Previous</button><div class="catalog-page-numbers" id="catalogPageNumbers"></div><span id="catalogPageLabel">Page 1 of 1</span><button type="button" id="catalogNext" data-catalog-page="next" aria-label="Next games">Next →</button></nav>
+          <div class="games-empty" id="catalogEmpty" hidden><span aria-hidden="true">⌕</span><h2>No games found</h2><p>Try another search or choose a different category.</p><button class="outline-button" id="clearCatalogSearch" type="button">Show all games</button></div>
+          <div class="games-empty favorites-empty" id="favoritesEmpty" hidden><span aria-hidden="true">♡</span><h2>No favorites yet</h2><p>Tap a heart on any game to add it to your Favorites.</p><button class="outline-button" id="browseGamesFromFavorites" type="button">Browse games</button></div>
+          <nav class="favorites-pagination" id="favoritesPagination" aria-label="Favorite game pages" hidden>
+            <button type="button" id="favoritesPrevious" aria-label="Previous favorite games">← Previous</button>
+            <span id="favoritesPageLabel">Page 1 of 1</span>
+            <button type="button" id="favoritesNext" aria-label="Next favorite games">Next →</button>
+          </nav>
+        </section>
+
+        <section class="about-view" id="aboutView" aria-labelledby="aboutTitle" hidden>
+          <section class="about-hero">
+            <div class="about-hero-copy">
+              <div class="about-eyebrow"><span aria-hidden="true">✦</span> A LITTLE ABOUT HyperPlay-Arcade</div>
+              <h1 id="aboutTitle">Find your next <span>favorite game.</span></h1>
+              <p class="about-lede">HyperPlay-Arcade brings game discovery, featured rewards and community energy together in one easy-to-explore game hub.</p>
+              <div class="about-hero-actions">
+                <button class="primary-play about-explore" type="button" data-about-home><span aria-hidden="true">↗</span> Explore the lobby</button>
+                <span class="about-hero-note">GAMES <i>·</i> REWARDS <i>·</i> COMMUNITY</span>
+              </div>
+            </div>
+            <div class="about-visual" role="img" aria-label="A glimpse of the colorful games in the HyperPlay-Arcade lobby">
+              <div class="about-visual-glow"></div>
+              <div class="about-game-card about-game-card-back"><img src="assets/dinopolis.webp" alt="" /></div>
+              <div class="about-game-card about-game-card-left"><img src="assets/rabbits.webp" alt="" /></div>
+              <div class="about-game-card about-game-card-main"><img src="assets/hammer-vulcan.webp" alt="" /></div>
+              <div class="about-game-card about-game-card-right"><img src="assets/magmas.webp" alt="" /></div>
+              <span class="about-visual-tag"><span aria-hidden="true">✦</span> A LOBBY BUILT TO EXPLORE</span>
+            </div>
+          </section>
+
+          <section class="about-pillars" aria-labelledby="aboutPillarsTitle">
+            <div class="about-section-heading">
+              <div>
+                <span class="about-eyebrow">THE HyperPlay-Arcade EXPERIENCE</span>
+                <h2 id="aboutPillarsTitle">A little more to discover.</h2>
+              </div>
+              <p>Everything is designed to help you find your way around—and enjoy the journey.</p>
+            </div>
+            <div class="about-pillar-grid">
+              <article class="about-pillar">
+                <span class="about-pillar-icon green" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.2"></circle><path d="m15.4 15.4 4.1 4.1"></path></svg></span>
+                <span class="about-pillar-index">01 <i>/</i> DISCOVER</span>
+                <h3>Find a new favorite</h3>
+                <p>Browse arcade games, explore the collection, and open a closer look at the titles that catch your eye.</p>
+              </article>
+              <article class="about-pillar">
+                <span class="about-pillar-icon purple" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m12 3 2.2 5.5L20 11l-5.8 2.1L12 19l-2.2-5.9L4 11l5.8-2.5L12 3Z"></path><path d="m19 15 .9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9L19 15Z"></path></svg></span>
+                <span class="about-pillar-index">02 <i>/</i> EXPLORE</span>
+                <h3>Keep rewards in view</h3>
+                <p>Promotions, tournaments and VIP highlights are part of the same easy-to-find lobby.</p>
+              </article>
+              <article class="about-pillar">
+                <span class="about-pillar-icon gold" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M16 20v-1.3a4.1 4.1 0 0 0-4.1-4.1H7a4.1 4.1 0 0 0-4.1 4.1V20"></path><circle cx="9.4" cy="7.2" r="3.6"></circle><path d="M16 3.8a3.6 3.6 0 0 1 0 6.9M18.2 14.8a4 4 0 0 1 2.9 3.9V20"></path></svg></span>
+                <span class="about-pillar-index">03 <i>/</i> FEEL THE ENERGY</span>
+                <h3>See what’s happening</h3>
+                <p>Live activity and community chat bring the buzz of the lobby into one shared experience.</p>
+              </article>
+            </div>
+          </section>
+
+          <section class="about-story">
+            <div class="about-story-mark" aria-hidden="true"><span> HP </span><i>✦</i></div>
+            <div class="about-story-copy">
+              <span class="about-eyebrow">OUR APPROACH</span>
+              <h2>One lobby. Many ways to play.</h2>
+              <p>From a quick search to a deeper look at a game, HyperPlay-Arcade is designed to make the next step easy to find. Games, featured moments and useful details all have a place—so you can spend less time looking around and more time choosing what feels right for you.</p>
+            </div>
+            <div class="about-story-points" aria-label="HyperPlay-Arcade highlights">
+              <span><b>01</b> Explore at your own pace</span>
+              <span><b>02</b> Find games and features in one place</span>
+              <span><b>03</b> Enjoy the games</span>
+            </div>
+          </section>
+
+          <p class="about-preview-note">Preview note: This project is a front-end prototype. Wallet requests are stored for admin review, but no payment or live game integration is connected. General Chat messages are shared on the live app server.</p>
+        </section>
+
+        <section class="exchange-view" id="exchangeView" aria-labelledby="exchangeTitle" hidden>
+          <div class="exchange-top-row">
+            <button class="back-link" id="exchangeBack" type="button"><span aria-hidden="true">←</span> Back to games</button>
+            <span class="exchange-demo-badge"><i aria-hidden="true"></i> Withdrawal Wallet</span>
+          </div>
+          <div class="exchange-page-heading">
+            <span class="about-eyebrow"><span aria-hidden="true">✦</span> HyperPlay-Arcade BALANCE</span>
+            <h1>Diamonds &amp; withdrawal</h1>
+            <p>See your estimated value and check the withdrawal threshold. No funds move in this prototype.</p>
+          </div>
+
+          <div class="exchange-layout">
+            <aside class="exchange-info" aria-label="Diamond balance and example rates">
+              <div class="exchange-intro">
+                <span class="exchange-kicker">YOUR DIAMONDS, WITH VALUE</span>
+                <h2>Know what your diamonds are worth.</h2>
+                <p>Your collected diamonds are fetched from your wallet automatically; this balance is read-only.</p>
+              </div>
+              <div class="exchange-balance-card">
+                <div>
+                  <span class="exchange-label">AVAILABLE DIAMONDS</span>
+                  <strong><span id="exchangeBalanceDisplay">100</span> <small>DIAMONDS</small></strong>
+                  <span class="exchange-balance-value" id="exchangeBalanceValue">≈ $0.05 USD</span>
+                </div>
+              </div>
+              <div class="exchange-rate-card">
+                <span class="exchange-rate-symbol" aria-hidden="true">↔</span>
+                <div>
+                  <span class="exchange-label">Real RATE</span>
+                  <strong>2,000 diamonds <i>=</i> $1.00</strong>
+                </div>
+              </div>
+            </aside>
+
+            <section class="exchange-form-card" aria-labelledby="exchangeTitle">
+              <div class="exchange-card-heading">
+                <div>
+                  <span class="exchange-label">DIAMOND VALUE PREVIEW</span>
+                  <h2 id="exchangeTitle">Estimate your balance</h2>
+                  <p>Your current balance and its estimated USD value</p>
+                </div>
+                <span class="exchange-card-mark" aria-hidden="true"><svg class="diamond-svg" focusable="false"><use href="#premiumDiamond"></use></svg></span>
+              </div>
+              <div class="exchange-amount-panel">
+                <span class="exchange-panel-label">COLLECTED DIAMONDS <b>Live ONLY</b></span>
+                <span class="exchange-amount-row">
+                  <span class="exchange-coin-mark" aria-hidden="true"><svg class="diamond-svg" focusable="false"><use href="#premiumDiamond"></use></svg></span>
+                  <output id="coinAmountDisplay" class="exchange-balance-output">100</output>
+                  <span class="exchange-unit">DIAMONDS</span>
+                </span>
+                <span class="exchange-panel-help" id="coinAmountHelp">This read-only balance updates automatically from your wallet.</span>
+              </div>
+              <div class="exchange-arrow" aria-hidden="true"><span>↓</span></div>
+              <div class="exchange-receive-panel">
+                <span class="exchange-panel-label">Estimated USD value <b>USD</b></span>
+                <span class="exchange-usd-row"><strong>$</strong><output id="usdAmount" for="coinAmountDisplay">0.05</output><span>USD</span></span>
+                <span class="exchange-panel-help">At this rate, 2,000 diamonds = $1.00.</span>
+              </div>
+              <p class="exchange-error" id="exchangeError" role="alert" hidden></p>
+              <p class="exchange-result" id="exchangeResult" aria-live="polite"></p>
+              <p class="exchange-disclaimer">Estimated value only. This demo records a withdrawal request; it does not transfer money.</p>
+              <section class="withdrawal-panel" aria-labelledby="withdrawalTitle">
+                <div class="withdrawal-heading">
+                  <div><span class="exchange-label">USDT WITHDRAWAL</span><h3 id="withdrawalTitle">Request a withdrawal</h3></div>
+                  <span class="withdrawal-minimum" id="withdrawalMinimumLabel">1,000,000 diamonds minimum</span>
+                </div>
+                <div class="withdrawal-wallet-status" id="withdrawalWalletStatus"><span class="withdrawal-wallet-icon" aria-hidden="true">₮</span><span><b id="withdrawalWalletLabel">USDT wallet not connected</b><small id="withdrawalWalletDetail">Add a USDT address in Profile to continue.</small></span><button type="button" id="connectUsdtFromWallet">Manage in Profile</button></div>
+                <p class="withdrawal-eligibility" id="withdrawalEligibility">A request requires a connected USDT wallet and at least 1,000,000 diamonds ($500 estimated value).</p>
+                <form id="withdrawalForm">
+                  <label class="withdrawal-amount-label" for="withdrawalAmount">Diamonds to exchange</label>
+                  <div class="withdrawal-amount-row">
+                    <input id="withdrawalAmount" type="number" min="1000000" max="100" step="1" placeholder="Minimum 1,000,000" inputmode="numeric" aria-describedby="withdrawalAmountHelp withdrawalStatus" />
+                    <span>DIAMONDS</span>
+                  </div>
+                  <span class="withdrawal-amount-help" id="withdrawalAmountHelp">Estimated value: <b id="withdrawalUsdValue">$0.00</b> USD</span>
+                  <label class="withdrawal-agreement"><input id="withdrawalAgree" type="checkbox" /><span>I understand this is a Live : diamonds are held while my request is reviewed. Rejected requests are refunded. No USDT is transferred.</span></label>
+                  <button class="withdrawal-button" id="withdrawalSubmit" type="submit" disabled>Exchange diamonds</button>
+                </form>
+                <p class="withdrawal-status" id="withdrawalStatus" role="status">No withdrawal requests yet.</p><button class="transfer-view-all withdrawal-history-button" id="viewPaymentHistory" type="button" hidden>View payment history <span>0</span><b aria-hidden="true">→</b></button><div class="withdrawal-request-list" id="withdrawalRequestList" aria-live="polite"></div>
+                <p class="withdrawal-disclaimer">Live only: admin review is stored on this server. Payment is not sent automatically; an admin must verify and mark it submitted. Never use real funds or sensitive credentials here.</p>
+              </section>
+            </section>
+          </div>
+        </section>
+
+        <section class="refer-view" id="referView" aria-labelledby="referTitle" hidden>
+          <section class="refer-hero">
+            <div class="refer-hero-copy">
+              <span class="refer-kicker"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12v9H4v-9M2 7h20v5H2zM12 7v14M12 7H7.5a2.5 2.5 0 1 1 2.3-3.5L12 7Zm0 0h4.5a2.5 2.5 0 1 0-2.3-3.5L12 7Z"/></svg> HyperPlay-Arcade REFERRAL CLUB</span>
+              <h1 id="referTitle">Good games are<br /><span>better shared.</span></h1>
+              <p>Invite your friends to play. Share your personal link and make every introduction count.</p>
+              <div class="refer-reward-line"><span class="refer-reward-icon" aria-hidden="true"><svg class="diamond-svg balance-diamond referral-diamond-svg"><use href="#premiumDiamond"></use></svg></span><span><b>100 diamonds</b><i>·</i><b>for each friend who joins</b></span></div>
+              <p class="refer-reward-timing">Reward is added to your wallet and challenge progress after 3 minutes.</p>
+              <button class="refer-primary" id="startSharing" type="button">Get your invite link <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></button>
+              <span class="refer-hero-caption">Your link. Your circle. Your rewards.</span>
+            </div>
+            <div class="refer-visual refer-visual-image"><img src="assets/referral-friends.png" alt="Two friends high-fiving as they share an invite" /></div>
+          </section>
+
+          <section class="refer-stats" aria-label="Referral activity">
+            <article class="refer-stat-card"><span class="refer-stat-icon refer-stat-green"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 20v-1.5a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4V20M9.5 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8ZM17 11a3.5 3.5 0 1 0 0-7M17 14.5a4 4 0 0 1 4 4V20"/></svg></span><span><small>INVITED FRIENDS</small><b id="referralInvitedCount">00</b></span><em>All time</em></article>
+            <article class="refer-stat-card"><span class="refer-stat-icon refer-stat-purple"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><span><small>PENDING REWARDS</small><b id="referralPendingCount">00</b></span></article>
+            <article class="refer-stat-card"><span class="refer-stat-icon refer-stat-diamond"><svg class="diamond-svg balance-diamond referral-diamond-svg" aria-hidden="true"><use href="#premiumDiamond"></use></svg></span><span><small>REWARDS EARNED</small><b id="referralEarnedCount">0 diamonds</b></span><em>Lifetime</em></article>
+          </section>
+
+          <div class="refer-content-grid">
+            <section class="refer-share-card" id="referralShare" aria-labelledby="referralShareTitle">
+              <div class="refer-card-heading"><span class="refer-section-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.1 0l3-3a5 5 0 0 0-7.1-7.1l-1.7 1.7M14 11a5 5 0 0 0-7.1 0l-3 3A5 5 0 0 0 12 21.1l1.7-1.7"/></svg></span><span><small>YOUR PERSONAL INVITE</small><h2 id="referralShareTitle">Your link is ready to share</h2></span><span class="refer-ready"><i></i> READY</span></div>
+              <p class="refer-card-lede">Send your unique link to friends. When they join, your invitation stays connected to you.</p>
+              <label class="refer-link-label" for="referralLink">YOUR SHARE LINK</label>
+              <div class="refer-link-row"><span class="refer-link-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.1 0l3-3a5 5 0 0 0-7.1-7.1l-1.7 1.7M14 11a5 5 0 0 0-7.1 0l-3 3A5 5 0 0 0 12 21.1l1.7-1.7"/></svg></span><input id="referralLink" type="text" readonly aria-label="Your unique referral link" /><button id="copyReferral" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"/></svg><span>Copy link</span></button></div>
+              <div class="refer-share-footer"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z"/><path d="m9 12 2 2 4-4"/></svg>Unique to your account</span><button class="refer-share-button" id="shareReferral" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.7 10.7 6.6-4.4m-6.6 7 6.6 4.4"/></svg>Share invite</button></div>
+              <div class="refer-demo-note"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-8h.01"/></svg><span>Verified signups are tracked securely across browsers. Rewards are processed by the server after 10 minutes.</span></div>
+            </section>
+
+            <section class="refer-steps-card" aria-labelledby="referStepsTitle">
+              <div class="refer-card-heading"><span class="refer-section-icon refer-section-purple"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M5 7h14M7 7l-3 6h6L7 7Zm10 0-3 6h6l-3-6ZM5 21h14"/></svg></span><span><small>THREE SIMPLE STEPS</small><h2 id="referStepsTitle">How it works</h2></span></div>
+              <ol class="refer-steps-list">
+                <li><span class="refer-step-num">01</span><span class="refer-step-icon"><svg viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.1 0l3-3a5 5 0 0 0-7.1-7.1l-1.7 1.7M14 11a5 5 0 0 0-7.1 0l-3 3A5 5 0 0 0 12 21.1l1.7-1.7"/></svg></span><span><b>Share your link</b><small>Send your personal invite to someone you know.</small></span></li>
+                <li><span class="refer-step-num">02</span><span class="refer-step-icon"><svg viewBox="0 0 24 24"><path d="M16 20v-1.5a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4V20M9.5 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8ZM17 11a3.5 3.5 0 1 0 0-7M17 14.5a4 4 0 0 1 4 4V20"/></svg></span><span><b>Your friend joins</b><small>They sign up through your referral link.</small></span></li>
+                <li><span class="refer-step-num">03</span><span class="refer-step-icon refer-step-diamond"><svg class="diamond-svg balance-diamond referral-diamond-svg"><use href="#premiumDiamond"></use></svg></span><span><b>Get 100 diamonds</b><small>After 10 minutes, 100 diamonds are added to your wallet and challenge progress.</small></span></li>
+              </ol>
+            </section>
+          </div>
+          <section class="refer-friends-card" aria-labelledby="referralFriendsTitle">
+            <div class="refer-card-heading"><span class="refer-section-icon refer-section-purple"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 20v-1.5a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4V20M9.5 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8ZM17 11a3.5 3.5 0 1 0 0-7M17 14.5a4 4 0 0 1 4 4V20"/></svg></span><span><small>YOUR INVITATIONS</small><h2 id="referralFriendsTitle">Invited friends</h2></span></div>
+            <div id="referralFriendsList" class="referral-friends-list" aria-live="polite"><div class="referral-friends-empty">Share your personal link to invite friends.</div></div>
+            <nav id="referralPagination" class="catalog-pagination" aria-label="Invitation pages" hidden></nav>
+          </section>
+          <p class="refer-terms-note"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z"/><path d="M12 8v4m0 4h.01"/></svg>Each eligible signup earns 100 diamonds after a 10-minute pending period. Please share responsibly.</p>
+        </section>
+
+        <section class="news-view feature-view" id="newsView" aria-labelledby="newsTitle" hidden>
+          <div class="feature-topline"><span class="feature-eyebrow"><span>✦</span> HyperPlay-Arcade JOURNAL</span><span class="feature-demo-tag"><i></i> PRODUCT UPDATES</span></div>
+          <header class="news-hero">
+            <div class="news-hero-copy"><span class="news-kicker"><i></i> THE LATEST FROM HyperPlay-Arcade</span><h1 id="newsTitle">Fresh features.<br /><span>First to know.</span></h1><p>Level milestones, your next challenge, and product updates—all in one place.</p></div>
+            <div class="news-hero-art" aria-hidden="true"><span class="news-orbit news-orbit-one"></span><span class="news-orbit news-orbit-two"></span><span class="news-spark news-spark-one">✦</span><span class="news-spark news-spark-two">✧</span><div class="news-mark">K<span>+</span></div><span class="news-art-caption">WHAT'S NEXT</span></div>
+          </header>
+          <section class="level-news-section" aria-labelledby="levelNewsTitle">
+            <div class="news-section-heading"><div><span class="feature-eyebrow">YOUR PROGRESS</span><h2 id="levelNewsTitle">Your latest level updates</h2></div><span class="news-update-count" id="levelNewsCount">0 updates</span></div>
+            <div class="level-news-feed" id="levelNewsFeed" aria-live="polite"></div>
+            <nav class="level-news-pagination" id="levelNewsPagination" aria-label="Level update pages" hidden>
+              <button type="button" id="levelNewsPrevious" aria-label="Previous updates">← Previous</button>
+              <span id="levelNewsPageLabel">Page 1 of 1</span>
+              <button type="button" id="levelNewsNext" aria-label="Next updates">Next →</button>
+            </nav>
+          </section>
+          <p class="news-disclaimer"><span>ⓘ</span> Level updates are stored in this browser for this account. No real-money service is connected.</p>
+        </section>
+
+        <section class="messages-view feature-view" id="messagesView" aria-labelledby="messagesTitle" hidden>
+          <header class="messages-hero">
+            <div><span class="feature-eyebrow">PRIVATE PLAYER MESSAGES</span><h1 id="messagesTitle">Your conversations.</h1><p>Browse the player directory to find someone and start a private chat.</p></div>
+            <button class="messages-find-button" type="button" id="showFindFriends"><span aria-hidden="true">＋</span> Find friends</button>
+          </header>
+                    <div class="messages-layout">
+            <section class="message-contacts" aria-labelledby="conversationListTitle"><header><div><span class="feature-eyebrow">INBOX</span><h2 id="conversationListTitle">Conversations</h2></div><span class="conversation-count" id="conversationCount">0</span></header><div class="message-conversation-list" id="messageConversationList"><p class="message-empty">No conversations yet. Find a friend by username to say hello.</p></div></section>
+            <section class="message-thread" aria-label="Direct message conversation">
+              <div class="message-thread-placeholder" id="messageThreadPlaceholder"><span class="message-placeholder-icon">✉</span><h2>Your private space</h2><p>Choose a conversation or find a friend to send a direct message.</p><button type="button" data-open-friend-finder>Find friends</button></div>
+              <div class="message-thread-active" id="messageThreadActive" hidden><header class="message-thread-header" id="messageThreadHeader"></header><div class="message-history" id="messageHistory" aria-live="polite"></div><div class="message-typing-indicator" id="messageTypingIndicator" role="status" aria-live="polite" hidden><span class="message-typing-bubble" aria-hidden="true"><i></i><i></i><i></i></span><span><b id="typingPeerName">Player</b> is typing</span></div><p class="message-rule-note" id="messageRuleNote"></p><form class="message-composer" id="messageComposer"><label class="sr-only" for="messageComposerText">Write a private message</label><textarea id="messageComposerText" maxlength="1000" rows="2" placeholder="Write a message…" required disabled></textarea><button type="submit" id="sendPrivateMessage" disabled>Send <span aria-hidden="true">↑</span></button></form></div>
+            </section>
+          </div>
+          <p class="messages-safety-note"><span aria-hidden="true">ⓘ</span> Live only: messages stay in this browser and appear in the two participants’ inboxes. This prototype has no server-side delivery or production privacy/security.</p>
+        </section>
+
+        <section class="friend-directory-view feature-view" id="friendDirectoryView" aria-labelledby="friendDirectoryTitle" hidden>
+          <header class="friend-directory-hero">
+            <button class="back-link" type="button" id="backToMessagesFromFriends"><span aria-hidden="true">←</span> Back to messages</button>
+            <div class="friend-directory-heading"><span class="feature-eyebrow">DISCOVER PLAYERS</span><h1 id="friendDirectoryTitle">Find your next<br /><span>conversation.</span></h1><p>Browse everyone. Choose a player to open a private chat.</p></div>
+            <label class="friend-directory-search" for="friendDirectorySearch"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7.2"/><path d="m16.5 16.5 4 4"/></svg><input id="friendDirectorySearch" type="search" placeholder="Search by name or username" autocomplete="off" autocapitalize="off" spellcheck="false" /></label>
+          </header>
+          <section class="friend-directory-section friend-directory-you" aria-labelledby="friendDirectoryYouTitle"><div class="friend-directory-section-heading"><div><span class="feature-eyebrow">YOUR ACCOUNT</span><h2 id="friendDirectoryYouTitle">You</h2></div></div><div id="friendDirectoryCurrent"></div></section>
+          <section class="friend-directory-section" aria-labelledby="friendDirectoryOthersTitle"><div class="friend-directory-section-heading"><div><span class="feature-eyebrow">THE COMMUNITY</span><h2 id="friendDirectoryOthersTitle">Other players</h2></div><span class="friend-directory-count" id="friendDirectoryCount">0 players</span></div><div class="friend-directory-list" id="friendDirectoryList" aria-live="polite"></div><p class="friend-directory-empty" id="friendDirectoryEmpty" hidden>No players match that search.</p></section>
+          <p class="messages-safety-note"><span aria-hidden="true">ⓘ</span> Online status is shared across browsers and expires after 10 minutes without a site visit. Private messages, read status, blocks, and typing indicators sync across browsers. New conversations allow 3 messages before a reply.</p>
+        </section>
+
+        <section class="profile-view feature-view" id="profileView" aria-labelledby="profileTitle" hidden>
+          <div class="feature-topline"><span class="feature-eyebrow"><span>✦</span> PLAYER SPACE</span><span class="feature-demo-tag"><i></i> ACCOUNT</span></div>
+          <section class="profile-hero">
+            <div class="profile-avatar-wrap"><img class="profile-avatar-image" id="profileAvatarImage" src="assets/challenge-avatars/avatar-starter.webp" alt="" hidden /><span class="profile-avatar-initials" id="profileAvatarInitials">U</span><span class="profile-online-dot" id="profileOnlineDot" aria-label="Online"></span></div>
+            <div class="profile-hero-copy"><span class="profile-label">YOUR PROFILE</span><h1 id="profileTitle"><span id="profileNameDisplay">Player</span></h1><p><span id="profileUsernameDisplay">@username</span> <span>·</span> <span id="profileCountryDisplay">Country not set</span></p><span class="profile-presence-status" id="profilePresenceStatus"><i></i>Online</span><div class="profile-badges"><span class="profile-rank-badge">◆ account</span><span class="profile-status-badge"><i></i> Signed in</span></div></div>
+            <button class="profile-edit-button" id="profileEditButton" type="button" data-scroll-to="accountSettings"><span>✎</span> Edit profile</button>
+            <div class="profile-stat-row" aria-label="Profile statistics"><div><small>DIAMONDS BALANCE</small><b><svg class="diamond-svg tiny-diamond" aria-hidden="true"><use href="#premiumDiamond"></use></svg><span data-wallet-balance>100</span></b></div><div><small>RANK POINTS</small><b id="profileRankPoints">0</b></div><div><small>VIP STATUS</small><b class="gold-text" id="profileVipStatus">Starter</b></div><div><small>LEVEL</small><b id="profileLevel">1</b></div></div>
+          </section>
+          <div class="profile-content-grid">
+            <section class="feature-card rank-progress-card" aria-labelledby="challengeProgressTitle"><div class="feature-card-heading"><div><h2 id="challengeProgressTitle">Your progress</h2></div><span class="mini-rank-icon" aria-hidden="true">✦</span></div><div class="challenge-heading"><img class="challenge-level-badge" id="challengeLevelBadge" src="assets/challenge-avatars/avatar-starter.webp" alt="" /><div><b id="challengeCurrentName">Diamond Starter</b><small id="challengeAvatarName">Current portrait · Space Pioneer</small></div></div><div class="challenge-progress-label"><span id="challengeProgressLabel">0 diamonds collected</span><b id="challengeTargetLabel">500 diamonds to win</b></div><div class="progress-line challenge-progress-line" role="progressbar" aria-label="Current diamond challenge progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span id="challengeProgressFill" style="width:0%"></span></div><div class="challenge-footnote"><span><b id="challengeTotalEarned">0</b> total earned</span><span id="challengeCompletionNote">500 more diamonds to unlock Diamond Starter.</span></div><div class="challenge-unlocked-gallery" id="challengeUnlockedGallery" hidden></div></section>
+            <section class="feature-card achievement-card" aria-labelledby="achievementCardTitle"><div class="feature-card-heading"><div><span class="feature-eyebrow">MILESTONES</span><h2 id="achievementCardTitle">Recent achievements</h2></div><button class="quiet-action" id="viewAllAchievements" type="button">View all</button></div><div class="achievement-list" id="achievementList" aria-live="polite"><p class="achievement-empty">Your first challenge win will appear here.</p></div></section>
+            <section class="feature-card activity-card" aria-labelledby="activityTitle"><div class="feature-card-heading"><div><span class="feature-eyebrow">YOUR WEEK</span><h2 id="activityTitle">Recent activity</h2></div><span class="activity-period">Last 7 days <small id="activityDateRange">Through today</small></span></div><div class="activity-chart" id="activityChart" role="img" aria-label="Diamond earnings over the last 7 days"></div><p class="activity-note" id="activitySummary" aria-live="polite"><span aria-hidden="true">◦</span> No diamond earnings in the last 7 days</p></section>
+            <section class="feature-card preference-card"><div class="feature-card-heading"><div><span class="feature-eyebrow">PERSONALIZE</span><h2>Profile preferences</h2></div><span class="preference-icon">⚙</span></div><label class="preference-row"><span><b>Show online status</b><small>Let friends see when you are around</small></span><input type="checkbox" id="showOnlineStatus" checked aria-label="Show online status" /></label><label class="preference-row"><span><b>Rank-up animations</b><small>Show each new level or character reward once on your profile</small></span><input type="checkbox" id="rankUpAnimations" checked aria-label="Rank-up animations" /></label><p class="profile-privacy-note">These preferences are saved to this browser profile. Messages are live previews, not a secure live service.</p></section>
+            <section class="feature-card sell-diamonds-card" id="sellDiamonds" aria-labelledby="sellDiamondsTitle">
+              <div class="feature-card-heading"><div><span class="feature-eyebrow">PLAYER TO PLAYER</span><h2 id="sellDiamondsTitle">Sell diamonds</h2></div><span class="preference-icon">◆</span></div>
+              <p class="sell-diamonds-balance">Available to sell: <b><span data-wallet-balance>100</span> diamonds</b></p>
+              <form id="sellDiamondsForm" class="account-settings-form" autocomplete="off">
+                <label for="sellUsername">Buyer’s username</label><input id="sellUsername" name="username" maxlength="21" placeholder="e.g. player_name" autocapitalize="off" spellcheck="false" required />
+                <label for="sellAmount">Diamonds to send</label><input id="sellAmount" name="amount" type="number" min="1" step="1" inputmode="numeric" placeholder="e.g. 5000" required />
+                <p class="account-form-status" id="sellDiamondsStatus" role="status" aria-live="polite"></p>
+                <button class="profile-save-button account-save-button" type="submit">Transfer diamonds <span>→</span></button>
+                <p class="profile-privacy-note">Diamonds are added to the other player instantly and deducted from you. Agree on the price directly with the buyer — transfers cannot be undone.</p>
+              </form>
+              <div class="transfer-history"><span class="feature-eyebrow">LATEST TRANSACTIONS</span><div class="transfer-list" id="transferList"></div><button class="transfer-view-all" id="viewAllTransactions" type="button">View all transactions <span>0</span><b aria-hidden="true">→</b></button></div>
+            </section>
+            <section class="feature-card account-settings-card" id="accountSettings" aria-labelledby="accountSettingsTitle">
+              <div class="feature-card-heading"><div><span class="feature-eyebrow">ACCOUNT DETAILS</span><h2 id="accountSettingsTitle">Your profile information</h2></div><span class="preference-icon">⚙</span></div>
+              <form id="accountSettingsForm" class="account-settings-form">
+                <label for="accountName">Full name</label><input id="accountName" name="name" maxlength="60" autocomplete="name" required />
+                <label for="accountUsername">Username</label><input id="accountUsername" name="username" minlength="3" maxlength="20" pattern="[A-Za-z0-9_]{3,20}" autocomplete="username" required />
+                <label for="accountPhone">Phone number</label><input id="accountPhone" name="phone" type="tel" maxlength="24" autocomplete="tel" placeholder="Optional" />
+                <label for="accountCountry">Country</label><select id="accountCountry" name="country" required><option value="">Choose your country</option><option>Australia</option><option>Canada</option><option>France</option><option>Germany</option><option>India</option><option>Japan</option><option>Pakistan</option><option>Saudi Arabia</option><option>South Africa</option><option>United Arab Emirates</option><option>United Kingdom</option><option>United States</option><option value="Other">Other</option></select>
+                <div class="account-password-divider"><span>Withdrawal Wallet</span><small>Save a network and address for admin review. A new address can be used only after approval.</small></div>
+                <label for="accountUsdtNetwork">USDT network</label><select id="accountUsdtNetwork" name="usdtNetwork"><option value="">Not connected</option><option value="TRC20">TRC20</option><option value="ERC20">ERC20</option><option value="BEP20">BEP20</option></select>
+                <label for="accountUsdtAddress">USDT address</label><input id="accountUsdtAddress" name="usdtAddress" maxlength="128" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Enter the address for the selected network" />
+                <p class="profile-privacy-note">Your wallet details are stored securely on our server and used only to process your payouts.</p>
+                <p class="profile-privacy-note" id="withdrawalAddressRequestStatus" aria-live="polite">No approved withdrawal wallet. Save an address to send it for admin review.</p>
+                <div class="account-password-divider"><span>Change password</span><small>Leave blank to keep your current password.</small></div>
+                <label for="currentPassword">Current password</label><input id="currentPassword" name="currentPassword" type="password" autocomplete="current-password" />
+                <label for="newPassword">New password</label><input id="newPassword" name="newPassword" type="password" minlength="8" autocomplete="new-password" />
+                <label for="confirmNewPassword">Confirm new password</label><input id="confirmNewPassword" name="confirmNewPassword" type="password" minlength="8" autocomplete="new-password" />
+                <p class="account-form-status" id="accountFormStatus" role="status" aria-live="polite"></p>
+                <button class="profile-save-button account-save-button" type="submit">Save profile <span>→</span></button>
+                <p class="profile-privacy-note">Prototype only: profile details sync to this live app server. Use a unique demo password and do not enter a real wallet address.</p>
+              </form>
+            </section>
+          
+            
+            
+            
+            
+            
+            
+          </div>
+        </section>
+
+        <section class="achievements-view feature-view" id="achievementsView" aria-labelledby="achievementsTitle" hidden>
+          <div class="feature-topline"><span class="feature-eyebrow"><span>✦</span> PLAYER SPACE</span><span class="feature-demo-tag"><i></i> YOUR MILESTONES</span></div>
+          <header class="achievement-history-hero"><div><span class="profile-label">DIAMOND JOURNEY</span><h1 id="achievementsTitle">Challenge achievements</h1><p>Your challenge wins, unlocked portraits, and diamond totals—newest first.</p></div><button class="transaction-back-button" id="backToProfileFromAchievements" type="button"><span aria-hidden="true">←</span> Back to profile</button></header>
+          <section class="feature-card achievement-history-card" aria-label="All challenge achievements"><div class="feature-card-heading"><div><span class="feature-eyebrow">COMPLETED CHALLENGES</span><h2>Your wins</h2></div><span class="achievement-history-note">Up to 100 milestones</span></div><div class="achievement-history-list" id="achievementsFullList" aria-live="polite"></div></section>
+        </section>
+
+        <section class="transaction-history-view feature-view" id="transactionHistoryView" aria-labelledby="transactionHistoryTitle" hidden>
+          <div class="feature-topline"><span class="feature-eyebrow"><span>✦</span> YOUR ACCOUNT</span><span class="feature-demo-tag"><i></i> PRIVATE HISTORY</span></div>
+          <header class="transaction-history-hero">
+            <div><span class="profile-label">PAYMENT HISTORY</span><h1 id="transactionHistoryTitle">Payment history</h1><p>All diamond-pack requests, withdrawals, and transfers, newest first.</p></div>
+            <button class="transaction-back-button" id="backToProfileFromTransactions" type="button"><span aria-hidden="true">←</span> Back to profile</button>
+          </header>
+          <section class="feature-card transaction-history-card" aria-label="All diamond transactions">
+            <div class="transaction-history-heading"><div><span class="feature-eyebrow">ALL PAYMENTS &amp; TRANSFERS</span><h2>Your records</h2></div><span class="transaction-count" id="transactionHistoryCount">0 transactions</span></div>
+            <div class="transaction-history-list transfer-list" id="transactionHistoryList" aria-live="polite"></div>
+            <nav class="transaction-pagination" id="transactionPagination" aria-label="Transaction history pages"></nav>
+            <p class="profile-privacy-note transaction-storage-note">Live records sync with this server; approved pack requests credit diamonds. No real payment is processed.</p>
+          </section>
+        </section>
+
+        <section class="daily-view feature-view" id="dailyView" aria-labelledby="dailyTitle" hidden>
+          <div class="room-page-toolbar"><button class="back-link" type="button" id="backFromDaily"><span aria-hidden="true">←</span> Back to lobby</button><span class="feature-demo-tag"><i></i> LIVE DIAMONDS </span></div>
+          <header class="daily-hero"><span class="feature-eyebrow"><span>✦</span> DAILY BATTLE</span><h1 id="dailyTitle">Your daily drop.<br /><span>Choose your lucky bottle.</span></h1><p>A little luck. A brilliant reward.</p><div class="daily-status" id="dailyStatus" role="status"></div></header>
+          <div class="daily-board" id="dailyBoard" aria-label="Daily Battle bottles"></div>
+          <div class="daily-result" id="dailyResult" role="status" aria-live="polite" hidden></div>
+        </section>
+
+        <section class="rank-view feature-view" id="rankView" aria-labelledby="rankTitle" hidden>
+          <div class="feature-topline"><span class="feature-eyebrow"><span>✦</span> THE LEADERBOARD</span><span class="feature-demo-tag"><i></i> LIVE RANKINGS</span></div>
+          <header class="rank-hero"><div class="rank-hero-copy"><span class="rank-season-label"><span>◉</span> SEASON 08 · 12 DAYS LEFT</span><h1 id="rankTitle">Your next rank<br /><span>is within reach.</span></h1><p>Climb the ranks, track your progress, and celebrate the community's top scores.</p><div class="rank-your-score"><span class="rank-medal diamond" id="rankMedal">L1</span><span><small>YOUR CURRENT POSITION</small><b id="rankPosition">Unranked</b></span><button type="button" class="rank-jump-button" data-profile-jump>My progress <span>↓</span></button></div></div><div class="rank-hero-art"><div class="rank-orbit rank-orbit-a"></div><div class="rank-orbit rank-orbit-b"></div><div class="rank-crown" aria-hidden="true"><img id="rankHeroPortrait" alt="" /><svg viewBox="0 0 100 76"><path d="M8 18 28 37 49 7l21 30 22-19-9 49H17L8 18Z" fill="url(#crownGold)" stroke="#f3d77e" stroke-width="3" stroke-linejoin="round"/><defs><linearGradient id="crownGold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffeaa1"/><stop offset=".55" stop-color="#e4b84e"/><stop offset="1" stop-color="#9c6a24"/></linearGradient></defs><circle cx="8" cy="14" r="5" fill="#fff0b0"/><circle cx="49" cy="5" r="5" fill="#fff0b0"/><circle cx="92" cy="14" r="5" fill="#fff0b0"/></svg></div><div class="rank-season-chip"><span>✦</span> DIAMOND SEASON</div><div class="rank-art-glow"></div></div></header>
+          <section class="rank-progress-panel feature-card" id="rankProgressPanel"><div class="rank-progress-copy"><span class="feature-eyebrow">YOUR NEXT MILESTONE</span><h2 id="rankMilestoneTitle">Level 1 <span>→</span> Level 2</h2><p id="rankMilestoneNote">Earn rank points by winning diamond challenges.</p></div><div class="rank-progress-meter"><div class="progress-line"><span id="rankMilestoneBar" style="width:0%"></span></div><div class="progress-caption"><span id="rankMilestoneStart"></span><span id="rankMilestoneEnd"></span></div></div><div class="rank-progress-percent"><b id="rankMilestonePercent">0%</b><small>complete</small></div></section>
+          <section class="leaderboard-section"><div class="leaderboard-heading"><div><span class="feature-eyebrow">COMMUNITY STANDOUTS</span><h2>Top players</h2></div><span class="leaderboard-live-label"><i></i> LIVE TOP 50 · 1,000+ PTS</span></div><p class="leaderboard-period" id="leaderboardPeriod">Players need at least 1,000 rank points to qualify.</p><div class="leaderboard-table"><div class="leaderboard-header"><span>RANK</span><span>PLAYER</span><span>TOP GAME</span><span>CHALLENGE</span><span>RANK POINTS</span><span>TIME</span></div><div id="leaderboardRows" aria-live="polite"></div></div><nav class="leaderboard-pagination" id="leaderboardPagination" aria-label="Leaderboard pages" hidden></nav><p class="rank-disclaimer">Only players with 1,000+ rank points qualify. The list is capped at 50 players and shows 10 per page. Rankings use accounts saved in this browser.</p></section>
+          
+        </section>
+
+        <section class="public-player-view feature-view" id="publicPlayerView" aria-labelledby="publicPlayerName" hidden>
+          <div class="public-player-toolbar"><button class="back-link" type="button" id="backFromPublicPlayer"><span aria-hidden="true">←</span> Back to rankings</button><span class="feature-demo-tag"><i></i> PLAYER HISTORY</span></div>
+          <header class="public-player-hero"><img id="publicPlayerAvatar" src="assets/challenge-avatars/avatar-starter.webp" alt="Player avatar" /><div class="public-player-copy"><span class="feature-eyebrow" id="publicPlayerRank">RANKED PLAYER</span><h1 id="publicPlayerName">Player</h1><p id="publicPlayerUsername">@player</p><div class="public-player-level"><span class="public-player-level-mark" id="publicPlayerLevel">L1</span><span><small>LEVEL TITLE</small><b id="publicPlayerLevelTitle">Diamond Starter</b></span></div></div><div class="public-player-stats"><span><small>PROFILE DIAMONDS</small><b id="publicPlayerDiamonds">0</b></span><span><small>MOST EARNED FROM</small><b id="publicPlayerBestGame">—</b></span></div></header>
+          <section class="public-player-rooms" aria-labelledby="publicPlayerRoomsTitle"><div class="section-heading"><h2 id="publicPlayerRoomsTitle">VIP room ownership</h2><span class="feature-eyebrow">ROOM BADGES &amp; CHARACTERS</span></div><div class="public-player-room-grid" id="publicPlayerRoomList"></div></section>
+          <section class="public-player-history" aria-labelledby="publicPlayerHistoryTitle"><div class="section-heading"><h2 id="publicPlayerHistoryTitle">Game reward history</h2><span class="feature-eyebrow">RECENT ACTIVITY</span></div><div class="public-player-history-list" id="publicPlayerHistory"></div></section>
+        </section>
+
+        <section class="vip-view feature-view" id="vipView" aria-labelledby="vipTitle" hidden>
+          <div class="feature-topline"><span class="feature-eyebrow"><span>✦</span> HyperPlay-Arcade VIP CLUB</span><span class="feature-demo-tag"><i></i> PREVIEW ONLY</span></div>
+          <header class="vip-hero"><div class="vip-hero-copy"><span class="vip-season-tag"><span class="vip-spark">✦</span> A CLUB ABOVE THE ORDINARY</span><h1 id="vipTitle">Your room.<br /><span>Your rules.</span></h1><p>Meet your crew in private rooms and collect diamonds as you climb the VIP ranks.</p><div class="vip-hero-actions"><button class="vip-primary-action" type="button" data-scroll-to="vipRooms">Explore VIP rooms <span>→</span></button></div></div><div class="vip-hero-visual" aria-hidden="true"><div class="vip-halo"></div><img class="vip-hero-character" src="assets/bull_new_transparent2.png" alt="" /></div></header>
+          <section class="promo-grid vip-club-grid" aria-label="VIP Club highlights">
+            <button class="promo-card promo-tall promo-daily" type="button" data-open-daily-rewards aria-label="Open seven-day daily diamond rewards"><span class="promo-visual vip-diamond-art"><svg class="diamond-svg"><use href="#premiumDiamond"></use></svg></span><span class="promo-arrow" aria-hidden="true">›</span><span class="promo-copy"><b>Daily Diamond Bonus</b><small>Claim today’s streak reward</small></span></button>
+            <button class="promo-card promo-mini promo-vip" type="button" data-scroll-to="vipRooms"><span class="promo-visual"><img src="assets/bull_new_transparent2.png" alt="" /></span><span class="promo-arrow" aria-hidden="true">›</span><span class="promo-copy"><b>Kika VIP Club</b><small>Your private lounge</small></span></button>
+            <button class="promo-card promo-mini promo-promotion" type="button" data-scroll-to="vipGames" aria-label="Play VIP games — jump to the games below"><span class="promo-visual"><img src="assets/promo-art-promotion.webp" alt="" /></span><span class="promo-arrow" aria-hidden="true">›</span><span class="promo-copy"><b>Play VIP Games</b><small>Jump straight to the games below</small></span></button>
+            <button class="promo-card promo-mini promo-boxes" type="button" data-scroll-to="vipRooms"><span class="promo-visual"><img src="assets/promo-art-boxes.png" alt="" /></span><span class="promo-arrow" aria-hidden="true">›</span><span class="promo-copy"><b>Club Perks</b><small>Explore your member benefits</small></span></button>
+                      </section>
+          <section class="vip-member-strip"><div class="vip-member-info"><span class="vip-member-icon">◆</span><span><small>YOUR MEMBERSHIP</small><b><span id="vipMemberRank">Starter</span> <em>VIP</em></b></span></div><div class="vip-member-stat"><small>AVAILABLE LIVE COINS</small><b><svg class="diamond-svg tiny-diamond" aria-hidden="true"><use href="#premiumDiamond"></use></svg><span data-wallet-balance>100</span></b></div><div class="vip-member-stat"><small>PERMANENT ROOM ACCESS</small><b><span id="ownedRoomCount">0 of 3</span> owned</b></div><button type="button" class="vip-outline-action" data-category="Rank System">Rank benefits <span>→</span></button></section>
+           <section class="vip-diamond-packs" id="vipDiamondPacks" aria-labelledby="diamondPacksTitle">
+             <div class="diamond-packs-heading">
+               <div><span class="diamond-packs-eyebrow">YOUR FIRST DIAMONDS</span><h2 id="diamondPacksTitle">Choose a diamond pack.</h2><p>Simple pricing for new members. Every pack uses the same clear rate.</p></div>
+               <span class="diamond-rate-note"><svg class="diamond-svg" aria-hidden="true"><use href="#premiumDiamond"></use></svg> 2,000 diamonds = $1</span>
+             </div>
+             <div class="diamond-pack-grid">
+               <article class="diamond-pack-card">
+                 <span class="diamond-pack-label">STARTER</span>
+                 <span class="diamond-pack-icon"><svg class="diamond-svg" aria-hidden="true"><use href="#premiumDiamond"></use></svg></span>
+                 <h3>Get started</h3><p>A little boost for your first visit.</p>
+                 <div class="diamond-pack-amount"><strong>2,000</strong><span>diamonds</span></div>
+                 <div class="diamond-pack-price"><strong>$1</strong><span>USD · one-time</span></div>
+                 <p class="diamond-pack-uses" data-pack-uses="starter">0 of 10 submissions used</p><button type="button" class="diamond-pack-action" data-diamond-pack="starter">Choose pack <span aria-hidden="true">→</span></button>
+               </article>
+               <article class="diamond-pack-card is-popular">
+                 <span class="diamond-pack-label">MOST POPULAR</span>
+                 <span class="diamond-pack-icon"><svg class="diamond-svg" aria-hidden="true"><use href="#premiumDiamond"></use></svg></span>
+                 <h3>Member favourite</h3><p>More room to explore and play.</p>
+                 <div class="diamond-pack-amount"><strong>10,000</strong><span>diamonds</span></div>
+                 <div class="diamond-pack-price"><strong>$5</strong><span>USD · one-time</span></div>
+                 <p class="diamond-pack-uses" data-pack-uses="popular">0 of 10 submissions used</p><button type="button" class="diamond-pack-action" data-diamond-pack="popular">Choose pack <span aria-hidden="true">→</span></button>
+               </article>
+               <article class="diamond-pack-card">
+                 <span class="diamond-pack-label">MAX PACK</span>
+                 <span class="diamond-pack-icon"><svg class="diamond-svg" aria-hidden="true"><use href="#premiumDiamond"></use></svg></span>
+                 <h3>Big reserve</h3><p>A larger pack for your account.</p>
+                 <div class="diamond-pack-amount"><strong>30,000</strong><span>diamonds</span></div>
+                 <div class="diamond-pack-price"><strong>$15</strong><span>USD · one-time</span></div>
+                 <p class="diamond-pack-uses" data-pack-uses="max">0 of 10 submissions used</p><button type="button" class="diamond-pack-action" data-diamond-pack="max">Choose pack <span aria-hidden="true">→</span></button>
+               </article>
+             </div>
+             <button type="button" class="diamond-record-link" id="viewDiamondPurchaseRecords">Transaction Record <span aria-hidden="true">→</span></button>
+             <p class="diamond-packs-disclaimer"><span aria-hidden="true">ⓘ</span> Live only: admin reviews requests from the Admin panel. Do not send real money here.</p>
+           </section>
+           <section class="vip-section vip-play-section" id="vipGames" aria-labelledby="vipGamesTitle">
+             <div class="vip-section-heading"><div><span class="feature-eyebrow">HyperPlay-Arcade ORIGINALS</span><h2 id="vipGamesTitle">Play VIP games.</h2><p>All four games are back. These games use diamonds only.</p></div><span class="feature-demo-tag"><i></i> COINS · NO CASH VALUE</span></div>
+             <div class="vip-play-grid">
+               <button class="vip-play-card" type="button" data-demo-game="neon-dice" aria-label="Play Neon Dice sample"><span class="vip-play-card-art"><img src="assets/neon-dice.webp" alt="" loading="lazy" /><span class="vip-play-card-tag">PICK 5</span></span><span class="vip-play-card-copy"><b>Neon Dice</b><small>Choose five lucky numbers</small><span class="vip-play-link">Play <i aria-hidden="true">→</i></span></span></button>
+               <button class="vip-play-card" type="button" data-demo-game="double-dice" aria-label="Play Double Dice sample"><span class="vip-play-card-art"><img src="assets/double-dice.webp" alt="" loading="lazy" /><span class="vip-play-card-tag">NUMBER DRAW</span></span><span class="vip-play-card-copy"><b>Double Dice</b><small>Pick five numbers from the board</small><span class="vip-play-link">Play <i aria-hidden="true">→</i></span></span></button>
+               <button class="vip-play-card" type="button" data-demo-game="lucky-five" aria-label="Play Lucky Five sample"><span class="vip-play-card-art"><img src="assets/lucky-five.webp" alt="" loading="lazy" /><span class="vip-play-card-tag">LUCKY 5</span></span><span class="vip-play-card-copy"><b>Lucky Five</b><small>Match your five-number draw</small><span class="vip-play-link">Play <i aria-hidden="true">→</i></span></span></button>
+               <button class="vip-play-card" type="button" data-demo-game="plinko" aria-label="Play Plinko sample"><span class="vip-play-card-art"><img src="assets/plinko-board-thumb.jpg" alt="" loading="lazy" /><span class="vip-play-card-tag">PLINKO</span></span><span class="vip-play-card-copy"><b>Plinko</b><small>Drop the ball through the pegs</small><span class="vip-play-link">Play <i aria-hidden="true">→</i></span></span></button>
+             </div>
+           </section>
+          <section class="vip-section vip-rooms-premium" id="vipRooms" aria-labelledby="vipRoomsTitle">
+            <div class="vip-section-heading"><div><span class="feature-eyebrow">PRIVATE DIAMOND CLUB ROOMS</span><h2 id="vipRoomsTitle">Choose your VIP Club Room.</h2><p>Diamond vault profit credits your wallet and challenge every 24 hours while deposited; withdraw your principal anytime, no fee. Game wins depend on luck.</p></div></div>
+            <div class="vip-room-grid">
+              <article class="vip-room-card room-aurora"><div class="room-card-top"><span class="room-symbol">A</span></div><span class="room-category">AURORA · VIP CLUB ROOM</span><h3>Aurora Club Room</h3><p>A celestial Club Room with member tables and 2% diamond profit every 24 hours.</p><div class="room-perk-tags"><span>Badge + lucky character</span><span>+1 level · diamond reward</span><span>2% · 24h vault</span></div><div class="room-meta"><span>PURCHASE FEE</span><b><svg class="diamond-svg tiny-diamond" aria-hidden="true"><use href="#premiumDiamond"></use></svg> 3,000 diamonds</b></div><button type="button" class="room-enter-button" data-vip-room="Aurora Club Room">Purchase <span>→</span></button></article>
+              <article class="vip-room-card room-onyx"><div class="room-card-top"><span class="room-symbol">O</span></div><span class="room-category">ONYX · VIP CLUB ROOM</span><h3>Onyx Club Room</h3><p>A polished Club Room with members-only seating and 5% diamond profit every 24 hours.</p><div class="room-perk-tags"><span>Badge + lucky character</span><span>+2 levels · diamond reward</span><span>5% · 24h vault</span></div><div class="room-meta"><span>PURCHASE FEE</span><b><svg class="diamond-svg tiny-diamond" aria-hidden="true"><use href="#premiumDiamond"></use></svg> 9,000 diamonds</b></div><button type="button" class="room-enter-button" data-vip-room="Onyx Club Room">Purchase <span>→</span></button></article>
+              <article class="vip-room-card room-emerald"><div class="room-card-top"><span class="room-symbol">E</span></div><span class="room-category">EMERALD · VIP CLUB ROOM</span><h3>Emerald Club Room</h3><p>The signature Club Room, with curated member previews and 10% diamond profit every 24 hours.</p><div class="room-perk-tags"><span>Badge + lucky character</span><span>+4 levels · diamond reward</span><span>10% · 24h vault</span></div><div class="room-meta"><span>PURCHASE FEE</span><b><svg class="diamond-svg tiny-diamond" aria-hidden="true"><use href="#premiumDiamond"></use></svg> 30,000 diamonds</b></div><button type="button" class="room-enter-button" data-vip-room="Emerald Club Room">Purchase <span>→</span></button></article>
+            </div>
+          </section>
+          <p class="vip-responsible-note"><span>♡</span> Live only: room access uses diamonds and is charged once per room in this browser. Messages are Live previews; no real payments, wagers, private messaging service, or live game provider is connected. </p>
+        </section>
+
+        <section class="support-view feature-view" id="supportView" aria-labelledby="supportTitle" hidden>
+          <div class="feature-topline"><span class="feature-eyebrow"><span>✦</span> HERE TO HELP</span><span class="feature-demo-tag"><i></i> LOCAL INBOX ACTIVE</span></div>
+          <header class="support-hero"><div><span class="support-kicker"><span class="support-pulse"></span> HyperPlay-Arcade CARE</span><h1 id="supportTitle">A clear message,<br /><span>to the admin inbox.</span></h1><p>Find a quick answer or send a message to the local support inbox. An administrator can review submitted messages.</p></div><div class="support-availability"><span class="support-orbit-icon">☏</span><span><b>Support inbox is open</b><small>Messages are saved for admin review</small></span><i></i></div></header>
+          <div class="support-layout"><div class="support-main"><section class="support-topics"><div class="support-section-heading"><div><span class="feature-eyebrow">QUICK HELP</span><h2>What can we help with?</h2></div></div><div class="support-topic-grid"><button type="button" data-support-topic="Account & profile"><span class="support-topic-icon violet">◎</span><b>Account &amp; profile</b><small>Sign-in, settings, security</small><span class="support-topic-arrow">→</span></button><button type="button" data-support-topic="Coins & wallet"><span class="support-topic-icon green"><svg class="diamond-svg" viewBox="0 0 24 24" aria-hidden="true"><use href="#premiumDiamond"></use></svg></span><b>Coins &amp; wallet</b><small>Balance and transactions</small><span class="support-topic-arrow">→</span></button><button type="button" data-support-topic="VIP rooms"><span class="support-topic-icon gold">◆</span><b>VIP rooms</b><small>Access and room features</small><span class="support-topic-arrow">→</span></button><button type="button" data-support-topic="Games & play"><span class="support-topic-icon blue">▣</span><b>Games &amp; play</b><small>Game help and responsible play</small><span class="support-topic-arrow">→</span></button></div></section><section class="support-faq"><div class="support-section-heading"><div><span class="feature-eyebrow">POPULAR ANSWERS</span><h2>Frequently asked.</h2></div><span class="faq-count">3 answers</span></div><details class="support-faq-item"><summary>Are wallet or coin purchases active here?<span>+</span></summary><p>No. Daily rewards and room access use diamonds. Withdrawal requests are saved in the local app for admin review; this prototype never transfers funds or pays out.</p></details><details class="support-faq-item"><summary>Can I use real money in VIP rooms?<span>+</span></summary><p>No. VIP rooms and game cards use sample diamond balances only. No real-money play, cash-out, or game-provider account is connected.</p></details><details class="support-faq-item"><summary>Where do I see my rank progress?<span>+</span></summary><p>Open Rank System from the sidebar to view the leaderboard and your progress toward the next tier.</p></details></section></div><section class="support-contact feature-card"><div class="support-contact-heading"><span class="support-contact-icon">✉</span><span class="feature-eyebrow">SEND A NOTE</span><h2>Let's sort it out.</h2><p>Email <a href="mailto:support.hyperplay.arcade@gmail.com">support.hyperplay.arcade@gmail.com</a> or use the admin inbox below. Never include passwords or payment credentials.</p></div><form id="supportForm">
+                    <label for="supportTopic">Issue type</label>
+                    <select id="supportTopic" name="topic" required>
+                      <option value="Account &amp; profile">Account &amp; profile</option>
+                      <option value="Coins &amp; wallet">Coins &amp; wallet</option>
+                      <option value="VIP rooms">VIP rooms</option>
+                      <option value="Games &amp; play">Games &amp; play</option>
+                      <option value="Other">Other</option>
+                    </select>
+                    <label for="supportUsername">Username</label>
+                    <input autocomplete="username" id="supportUsername" name="username" maxlength="64" placeholder="Your username" required />
+                    <label for="supportEmail">Email address</label>
+                    <input autocomplete="email" id="supportEmail" name="email" maxlength="254" placeholder="you@example.com" required type="email" />
+                    <label for="supportMessage">How can we help?</label>
+                    <textarea id="supportMessage" name="message" maxlength="4000" minlength="8" placeholder="Share a few details..." required rows="4"></textarea>
+                    <button class="support-submit" type="submit">Send to support <span>→</span></button>
+                    <small class="support-form-note">Saved in the local admin inbox; no email is sent.</small>
+                    <p class="support-form-status" id="supportFormStatus" role="status" aria-live="polite"></p>
+                  </form></section></div><p class="support-safety-note"><span>ⓘ</span> Never share your password, payment details, or one-time sign-in codes in a support message.</p>
+        </section>
+
+
+        <section class="vip-room-page feature-view" id="vipRoomPage" aria-labelledby="vipRoomPageTitle" hidden>
+          <div class="room-page-toolbar"><button class="back-link" type="button" id="backToVipRooms"><span aria-hidden="true">←</span> All VIP rooms</button><span class="feature-demo-tag"><i></i> DIAMONDS </span></div>
+          <div class="vip-room-experience theme-aurora" id="vipRoomExperience">
+            <header class="vip-room-modal-head"><div class="vip-room-modal-mark"><svg class="diamond-svg" aria-hidden="true"><use href="#premiumDiamond"></use></svg></div><div class="vip-room-modal-title"><span id="vipRoomCategory">AURORA · VIP CLUB ROOM</span><h1 id="vipRoomPageTitle">Aurora Club Room</h1></div><div class="vip-room-modal-fee"><small>PURCHASE FEE</small><b><svg class="diamond-svg tiny-diamond" aria-hidden="true"><use href="#premiumDiamond"></use></svg><span id="vipRoomPageEntryFee">3,000 diamonds</span></b></div></header>
+            <div class="room-purchase-banner" id="roomPurchaseBanner"><div><b id="roomAccessStatus">Purchase once. Keep access permanently.</b><span id="roomAccessDetails">Your room entry fee is charged only once; future visits are free.</span></div><button type="button" id="buyVipRoomAccess">Purchase access</button></div>
+            <div class="vip-room-hero"><div class="vip-room-hero-orbit orbit-one"></div><div class="vip-room-hero-orbit orbit-two"></div><span class="vip-room-access"><i></i> ROOM ACCESS. </span><h2 id="vipRoomWelcome">A private corner beneath the northern lights.</h2><p id="vipRoomPageDescription">Your private member lounge is ready.</p><div class="vip-room-hero-footer"><span>DIAMOND MEMBERS ONLY</span></div></div>
+            <div class="vip-room-modal-grid"><section class="vip-room-member-panel"><span class="feature-eyebrow">INSIDE THE LOUNGE</span><h2>Gather with your people.</h2><p>A quiet, polished space for your VIP circle.</p><div class="vip-room-member-stack"><img src="assets/fat-drac.webp" alt="" /><img src="assets/rabbits.webp" alt="" /><img src="assets/dinopolis.webp" alt="" /><span>+ VIPs</span></div><div class="vip-room-welcome-note"><span>✦</span><span><b>Host's welcome</b><small>Make yourself at home. Your room preview is ready.</small></span></div></section><section class="vip-room-perks-panel"><span class="feature-eyebrow">YOUR ROOM PRIVILEGES</span><h2>What you get in this room</h2><ul id="vipRoomPerksList"><li><span>✦</span>Aurora VIP nameplate and profile halo</li></ul><small>Visual benefit previews · no live services connected</small></section></div>
+            <div class="room-tools-grid">
+              <section class="room-tool-card room-badge-card" aria-labelledby="roomBadgeTitle"><div class="room-badge-medallion" id="vipRoomBadgeMark" aria-hidden="true">A</div><span class="feature-eyebrow">YOUR ROOM BADGE</span><h2 id="roomBadgeTitle">Claim your signature badge.</h2><b class="room-badge-name" id="vipRoomBadgeName">Aurora Halo</b><p id="vipRoomBadgeStatus" role="status">Claim your room badge for your profile.</p><button class="room-tool-button" type="button" id="claimVipRoomBadge">Claim badge + character</button></section>
+              <section class="room-tool-card room-vault-card" aria-labelledby="roomVaultTitle">
+                <div class="room-vault-heading"><div><span class="feature-eyebrow">24-HOUR DIAMOND VAULT. </span><h2 id="roomVaultTitle">Deposit &amp; earn daily.</h2></div><strong class="room-rate-chip" id="roomCommissionRate">2%</strong></div>
+                <p class="room-vault-description">Your deposit stays in the vault. Diamond profit is added to your wallet and challenge every 24 hours; withdraw your principal anytime without a fee.</p>
+                <div class="room-vault-tier"><span id="roomDepositTier">Daily payout based on your deposit</span><span>Withdraw anytime · no fee</span></div>
+                <form class="room-deposit-form" id="roomDepositForm">
+                  <label for="roomDepositAmount">Diamonds to deposit</label>
+                  <div class="room-deposit-input"><svg class="diamond-svg tiny-diamond" aria-hidden="true"><use href="#premiumDiamond"></use></svg><input id="roomDepositAmount" type="number" min="1" max="100" step="0.01" value="10" inputmode="decimal" /><span>diamonds</span></div>
+                  <div class="room-deposit-meta"><span id="roomDepositBalance">100 diamonds available</span><span id="roomDepositEstimate">Profit is credited every 24 hours while your deposit remains active.</span></div>
+                  <button class="room-tool-button" type="submit" id="roomDepositSubmit">Deposit &amp; start daily profit</button>
+                </form>
+                <div class="room-deposit-active" id="roomDepositActive" hidden>
+                  <div class="room-deposit-stats"><div><small>DEPOSITED</small><b id="roomDepositAmountLocked">10 diamonds</b></div><div><small>PROFIT PAID</small><b id="roomDepositProfitPaid">0 diamonds</b></div><div><small>DAILY PROFIT</small><b id="roomDepositDailyProfit">0.2 diamonds</b></div></div>
+                  <p id="roomDepositCountdown" role="status" aria-live="polite">Next profit in 24:00:00</p>
+                  <button class="room-tool-button" type="button" id="withdrawRoomDeposit" disabled>Withdraw deposit · no fee</button>
+                </div>
+                <p class="room-vault-safety">Browser-only : daily profits are simulated diamonds with no cash value. No real deposits or payouts are connected.</p>
+              </section>
+            </div>
+            <footer class="room-page-footer"><div><b id="vipRoomVisitCopy">Room preview. Purchase access once to unlock all room features permanently.</b><span>Current balance: <strong id="vipRoomPageBalance">100 diamonds</strong></span></div><button type="button" id="leaveVipRoom">Leave room <span>→</span></button></footer>
+          </div>
+        </section>
+
+        <section class="demo-game-view feature-view" id="demoGameView" aria-labelledby="demoGameTitle" hidden>
+          <div class="demo-game-topline"><button class="back-link" type="button" id="backFromDemo"><span aria-hidden="true">←</span> Back to VIP Club</button><span class="feature-demo-tag"><i></i> Dimonds COINS · NO CASH VALUE</span></div>
+          <header class="demo-game-hero"><div class="demo-game-copy"><span class="feature-eyebrow"><span>✦</span> HyperPlay-Arcade ORIGINALS</span><h1 id="demoGameTitle">Neon Dice</h1><p id="demoGameDescription">Pick five numbers from a fresh 5 × 7 board. Match the draw to earn a bonus.</p><div class="demo-game-badges" id="demoGameBadges"><span><b>5 × 7</b> number board</span><span><b>Pick 5</b> numbers</span><span><b>Up to 100%</b> bonus</span></div></div><div class="demo-game-art"><img id="demoGameCover" src="assets/magmas.webp" alt="" /><div class="demo-game-art-shade"></div><div class="demo-dice-stage" id="demoDiceStage" aria-live="polite"><span class="demo-die" id="demoDieOne">3</span><span class="demo-die" id="demoDieTwo">5</span></div><span class="demo-art-caption" id="demoArtCaption">35 NUMBERS · PICK 5</span></div></header>
+          <section class="plinko-board-panel" id="plinkoBoardPanel" aria-label="Interactive Plinko board" hidden>
+            <div class="plinko-panel-heading">
+              <div><span class="feature-eyebrow">LIVE DROP BOARD</span><h2>Drop a ball through the pegs.</h2><p>78 pegs, 13 multipliers, and a balanced 50/50 win chance.</p></div>
+              <p class="plinko-board-status" id="plinkoBoardStatus" role="status" aria-live="polite">Choose a diamond bet below, then drop the ball.</p>
+            </div>
+            <div class="plinko-board-layout">
+              <div class="plinko-board-shell">
+                <svg class="plinko-board-svg" id="plinkoBoardSvg" viewBox="0 0 440 480" role="img" aria-labelledby="plinkoSvgTitle plinkoSvgDesc">
+                  <title id="plinkoSvgTitle">Plinko ball drop board</title>
+                  <desc id="plinkoSvgDesc">One ball per ten diamonds starts in the gold home inlet, bounces through 78 pegs across twelve rows, then lands in a green multiplier or a red zero-return pocket.</desc>
+                  <defs>
+                    <linearGradient id="plinkoPanelGradient" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#35304e"/><stop offset="1" stop-color="#1d2235"/></linearGradient>
+                    <linearGradient id="plinkoWinGradient" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#2acb7f"/><stop offset="1" stop-color="#126a58"/></linearGradient>
+                    <linearGradient id="plinkoLossGradient" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#724052"/><stop offset="1" stop-color="#462936"/></linearGradient>
+                    <linearGradient id="plinkoEntryGradient" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffe99a"/><stop offset=".38" stop-color="#c78d3e"/><stop offset="1" stop-color="#4b3144"/></linearGradient>
+                    <radialGradient id="plinkoBallGradient" cx="31%" cy="25%" r="75%"><stop stop-color="#fff9d7"/><stop offset=".28" stop-color="#ffe27e"/><stop offset=".72" stop-color="#f2bd4f"/><stop offset="1" stop-color="#bd7a2c"/></radialGradient>
+                    <radialGradient id="plinkoPegGradient" cx="32%" cy="28%" r="75%"><stop stop-color="#f8fbff"/><stop offset="1" stop-color="#9eacc8"/></radialGradient>
+                    <filter id="plinkoBallGlow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="4" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+                  </defs>
+                  <rect class="plinko-board-bg" x="22" y="12" width="396" height="456" rx="24" fill="url(#plinkoPanelGradient)" stroke="rgba(190,169,255,.22)"/>
+                  <path class="plinko-rail" d="M51 42V422M389 42V422" />
+                  <g class="plinko-pegs" id="plinkoPegs" aria-hidden="true"></g>
+                  <g class="plinko-entry" aria-hidden="true">
+                    <text x="220" y="20">HOME</text>
+                    <ellipse class="plinko-entry-shadow" cx="220" cy="35" rx="20" ry="13" />
+                    <ellipse class="plinko-entry-hole" cx="220" cy="34" rx="14" ry="8.5" />
+                    <ellipse class="plinko-entry-rim" cx="220" cy="32" rx="18" ry="11" />
+                  </g>
+                  <circle id="plinkoBall" class="plinko-ball" cx="220" cy="34" r="8" aria-hidden="true" />
+                  <circle id="plinkoBallShine" class="plinko-ball-shine" cx="218" cy="31.6" r="2.1" aria-hidden="true" />
+                  <g class="plinko-pockets" id="plinkoPockets" aria-hidden="true"></g>
+                </svg>
+              </div>
+            </div>
+          </section>
+          <section class="dice-pick-panel" id="dicePickPanel" aria-labelledby="dicePickHeading" hidden>
+            <div class="dice-pick-heading">
+              <div><span class="feature-eyebrow">LUCKY NUMBER DRAW</span><h2 id="dicePickHeading">Choose 5 numbers</h2><p>Each round generates 35 unique random numbers, sorts them low to high, and reveals five numbers.</p></div>
+              <div class="dice-pick-count" id="dicePickCount" aria-live="polite">0 / 5 selected</div>
+            </div>
+            <div class="dice-number-grid" id="diceNumberGrid" role="group" aria-label="Choose five numbers from the 5 by 7 board"></div>
+            <div class="dice-pick-footer"><p class="dice-pick-result" id="dicePickResult" role="status" aria-live="polite">Choose five numbers. A new shuffled board is used each round.</p><button type="button" class="dice-new-board" id="newDiceBoard" hidden>New number board</button></div>
+            
+          </section>
+          <div class="demo-game-layout"><section class="demo-bet-card" aria-labelledby="betPanelTitle"><div class="demo-bet-heading"><div><span class="feature-eyebrow">YOUR ROUND</span><h2 id="betPanelTitle">Play a round</h2></div><div class="demo-wallet-chip"><svg class="diamond-svg tiny-diamond" aria-hidden="true"><use href="#premiumDiamond"></use></svg><span data-wallet-balance>100</span></div></div><p class="demo-bet-help">Choose a round amount in steps of 10 diamonds. Each round has a 50% chance to match at least one pick. The amount is deducted first; any bonus is shown separately.</p><label class="demo-bet-label" for="demoBetAmount">Round amount <span id="demoBetLimit">Max 100</span></label><div class="demo-bet-input-wrap"><svg class="diamond-svg tiny-diamond" aria-hidden="true"><use href="#premiumDiamond"></use></svg><input id="demoBetAmount" type="number" min="10" max="100" step="10" value="10" inputmode="numeric" aria-describedby="demoBetError" /><span>diamonds</span></div><div class="demo-bet-presets" role="group" aria-label="Quick bet amounts"><button type="button" data-bet-amount="10">10</button><button type="button" data-bet-amount="20">20</button><button type="button" data-bet-amount="50">50</button><button type="button" data-bet-amount="100">100</button></div><p class="demo-bet-error" id="demoBetError" role="alert" hidden></p><button class="demo-roll-button" type="button" id="placeDemoBet"><svg aria-hidden="true"><use href="#dieIcon"></use></svg><span id="demoRollLabel">Roll the dice</span></button><p class="demo-round-result" id="demoRoundResult" role="status" aria-live="polite">Play your first round to start.</p><div class="demo-rules-note"><b>How it works</b><span id="demoRuleText">Pick five numbers from the sorted 5 × 7 board. Winners are highlighted on the board; returns go to diamonds, not points.</span><b class="demo-fairness-heading">Fairness note</b><span id="demoFairnessText">Luck decides this round. Randomness is Live; no server verification is available. Diamonds only; no real-money play.</span></div></section><aside class="demo-side-card"><div class="demo-side-art"><img src="assets/neon-dice.webp" alt="" loading="lazy" /></div><span class="feature-eyebrow">READ THE BOARD</span><h2>Results stay on the numbers.</h2><p>Drawn winners glow green. Your selected numbers that miss turn red in their original cells.</p><p class="demo-safety-copy">Any return is credited directly to your diamond balance, never to points.</p><button type="button" class="vip-outline-action" data-category="VIP Club">Back to VIP Club <span>→</span></button></aside></div>
+          <section class="demo-history-card"><div><span class="feature-eyebrow">RECENT ROUNDS</span><h2>Your latest results</h2></div><div class="demo-history-list" id="demoHistoryList"><span class="demo-history-empty">Your rounds will appear here.</span></div></section>
+        </section>
+
+        <section class="detail-view" id="detailView" hidden>
+          <button class="back-link" id="backToLobby"><span>←</span> Back to games</button>
+          <div class="detail-hero">
+            <div class="detail-cover-wrap"><img class="detail-cover" id="detailCover" src="" alt="" /><span class="cover-label">FEATURED GAME</span><button class="play-cover" id="playGame"><span>▶</span> Play now</button></div>
+            <div class="detail-copy">
+              <div class="detail-eyebrow"><span class="live-indicator"></span> LIVE GAME DETAILS</div>
+              <h1 id="detailTitle">Hammer of Vulcan</h1>
+              <div class="detail-meta"><span id="detailProvider">Pragmatic Play</span><i></i><span id="detailCategory">Arcade games</span><i></i><span><span id="detailRatingValue">New</span> <b class="star">★</b> (<span id="detailRatingCount">0</span>)</span><i></i><span><span id="detailPlayers">0</span> players</span></div>
+              <div class="user-rating"><span>Rate this game</span><div id="gameRatingStars" role="group" aria-label="Rate this game from 1 to 5 stars"><button type="button" data-rate-game="1" aria-label="Rate 1 out of 5 stars">★</button> <button type="button" data-rate-game="2" aria-label="Rate 2 out of 5 stars">★</button> <button type="button" data-rate-game="3" aria-label="Rate 3 out of 5 stars">★</button> <button type="button" data-rate-game="4" aria-label="Rate 4 out of 5 stars">★</button> <button type="button" data-rate-game="5" aria-label="Rate 5 out of 5 stars">★</button></div><small>One rating per account; you can update it.</small></div>
+              <div class="detail-description" id="detailDescription">Forge your fortune in a volcanic world of fiery spins, ancient treasures and powerful wins.</div>
+              <div class="detail-buttons"><button class="primary-play" id="playGameMain"><span>▶</span> Play game</button><button class="outline-button" id="favoriteDetail"><span>♡</span> Add to favorites</button></div>
+              <div class="terms-box"><h2>Game details</h2><p>This game is provided for entertainment. Game availability and features may vary by region and provider.</p><p>This demo has no real-money play, deposits, or cash payouts.</p></div>
+            </div>
+          </div>
+          <div class="hp-sponsor-row"><div class="hp-sponsor" data-size="300x250"></div><div class="hp-sponsor" data-size="160x300"></div></div>
+          <aside class="leaderboard-game-context" id="leaderboardGameContext" aria-live="polite" hidden><img id="leaderboardGamePlayerAvatar" src="assets/challenge-avatars/avatar-starter.webp" alt="" /><div class="leaderboard-game-context-copy"><span class="feature-eyebrow">RANKING PLAYER · GAME HISTORY</span><b id="leaderboardGamePlayerName">Player</b><small id="leaderboardGamePlayerSummary">Game reward and ranking details</small></div><button class="outline-button" type="button" id="leaderboardGameViewPlayer">View player history</button></aside>
+          <div class="detail-games-block">
+            <div class="section-heading detail-heading"><h2><span class="heading-icon gold" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 3h8v4h4v2a4 4 0 0 1-4 4h-.5a5 5 0 0 1-2.5 2v3h4v3H7v-3h4v-3a5 5 0 0 1-2.5-2H8a4 4 0 0 1-4-4V7h4V3Zm-2 6a2 2 0 0 0 2 2V9H6Zm12 2a2 2 0 0 0 2-2h-2v2Z"/></svg></span> Related games</h2><div class="section-actions"><button class="carousel-btn" data-scroll="relatedTrack" data-direction="left" aria-label="Previous related games">‹</button><button class="carousel-btn next" data-scroll="relatedTrack" data-direction="right" aria-label="Next related games">›</button></div></div>
+            <div class="related-track" id="relatedTrack"></div>
+          </div>
+          <div class="providers-block"><div class="section-heading detail-heading"><h2><span class="heading-icon">▰</span> Providers</h2><div class="section-actions"><button class="carousel-btn" data-scroll="providersTrack" data-direction="left" aria-label="Previous providers">‹</button><button class="carousel-btn next" data-scroll="providersTrack" data-direction="right" aria-label="Next providers">›</button></div></div><div class="providers-track" id="providersTrack"><div class="provider-card"><b>LF</b><span>LUMEN FORGE</span></div><div class="provider-card serif">MOONVEIL<small>STUDIOS</small></div><div class="provider-card condensed">PRISMARC</div><div class="provider-card">◈ EMBER ARC</div><div class="provider-card">✦ STARLING</div><div class="provider-card">◩ GOLDEN BYTE</div></div></div>
+          <footer class="detail-footer"><a href="/games">Games</a><a href="/about">About us</a><a href="/support">Support</a><a href="/sitemap">Game sitemap</a><small>HyperPlay-Arcade prototype · no real-money play or payment processing</small></footer>
+        </section>
+        <div class="empty-state" id="emptyState" hidden><span class="empty-search">⌕</span><h2>No games found</h2><p>Try another title or clear your search.</p><button class="outline-button" id="clearSearch">Clear search</button></div>
+
+        <!-- Ads shown at the bottom of every page -->
+        <div class="hp-sponsor-row"><div class="hp-sponsor" data-size="300x250"></div><div class="hp-sponsor" data-size="160x300"></div></div>
+        <script async fetchpriority="high" data-cfasync="false" src="https://bauval.org/21/29241f203c9ce57035042f764c619359"></script>
+        <div id="container-29241f203c9ce57035042f764c619359" class="hp-sponsor-native"></div>
+      </section>
+
+      <aside class="chat-panel" id="chatPanel" aria-label="General chat" hidden>
+        <div class="chat-head"><h2><span class="chat-icon">▰</span> General Chat</h2><span class="online-count" id="chatParticipantCount" title="Unique users in recent messages">0</span><div class="chat-avatars" id="chatAvatars" aria-hidden="true"></div><button class="online-arrow" aria-label="Chat users">➜</button></div>
+        <div class="chat-messages" id="chatMessages" aria-live="polite" aria-relevant="additions text"><p class="chat-empty">Loading General Chat…</p></div>
+        <form class="chat-compose" id="chatForm"><label class="sr-only" for="chatInput">Your message</label><textarea id="chatInput" rows="1" maxlength="500" placeholder="Your message..." aria-label="Your message"></textarea><div class="chat-compose-actions"><button type="button" class="emoji-button" id="emojiButton" aria-label="Add emoji">☻</button><button type="submit" class="send-button" aria-label="Send message">➤</button></div></form>
+      </aside>
+    </div>
+    <nav class="mobile-bottom-nav" aria-label="Mobile navigation"><button data-category="All games" class="active" aria-current="page"><span aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1V10Z"/></svg></span>Home</button><button data-category="Favorites"><span aria-hidden="true">♥</span>Favorites</button><button data-category="Games"><span aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></span>Games</button><button data-category="Search"><span aria-hidden="true">⌕</span>Search</button><button id="mobileChatToggle" data-category="Chat" aria-expanded="false" hidden><span aria-hidden="true">▰</span>Chat</button><button data-category="Messages" aria-label="Messages"><i class="notification-dot mobile-unread-dot" id="messagesUnreadMobile" aria-hidden="true" hidden></i><span aria-hidden="true">✉</span>Messages</button><button data-category="Profile"><span aria-hidden="true">◉</span>Profile</button></nav>
+  </main>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="global-typing-indicator" id="globalTypingIndicator" role="status" aria-live="polite" hidden><span class="message-typing-bubble" aria-hidden="true"><i></i><i></i><i></i></span><span><b id="globalTypingName">Player</b> is typing to you</span><button class="global-typing-open" id="globalTypingOpen" type="button">Open chat <span aria-hidden="true">→</span></button></div>
+  <div class="auth-backdrop" id="authBackdrop" hidden>
+    <section class="auth-modal" role="dialog" aria-modal="true" aria-labelledby="authTitle" aria-describedby="authDescription">
+      <button class="auth-close" id="authClose" type="button" aria-label="Close sign-in dialog">×</button>
+      <div class="auth-brand-mark" aria-hidden="true"><span>◆</span></div><span class="auth-kicker">WELCOME TO HyperPlay-Arcade</span><h2 id="authTitle">Your next game starts here.</h2><p class="auth-description" id="authDescription">Sign in or create a account to explore the full experience.</p>
+      <div class="auth-tabs" role="tablist" aria-label="Account access"><button type="button" id="authSignInTab" class="active" role="tab" aria-selected="true">Sign in</button><button type="button" id="authSignUpTab" role="tab" aria-selected="false">Create account</button></div>
+      <form id="signInForm" class="auth-form">
+        <label for="signInIdentifier">Username or email</label><input id="signInIdentifier" name="identifier" autocomplete="username" placeholder="Your username or email" required />
+        <label for="signInPassword">Password</label><input id="signInPassword" name="password" type="password" autocomplete="current-password" placeholder="Your password" required />
+        <button type="button" id="forgotPassword" class="auth-forgot">Forgot password?</button>
+        <p class="auth-form-status" id="signInStatus" role="alert" aria-live="polite"></p><button class="auth-submit" type="submit">Sign in <span>→</span></button>
+      </form>
+      <form id="signUpForm" class="auth-form" hidden>
+        <label for="signUpName">Full name</label><input id="signUpName" name="name" autocomplete="name" maxlength="60" placeholder="Your name" required />
+        <label for="signUpUsername">Username</label><input id="signUpUsername" name="username" autocomplete="username" minlength="3" maxlength="20" pattern="[a-z0-9]{3,20}" autocapitalize="none" spellcheck="false" title="Use 3–20 lowercase letters and numbers only" placeholder="3–20 lowercase letters or numbers" required />
+        <label for="signUpEmail">Email</label><input id="signUpEmail" name="email" type="email" autocomplete="email" placeholder="you@example.com" required />
+        <label for="signUpCountry">Country</label><select id="signUpCountry" name="country" required><option value="">Choose your country</option><option>Australia</option><option>Canada</option><option>France</option><option>Germany</option><option>India</option><option>Japan</option><option>Pakistan</option><option>Saudi Arabia</option><option>South Africa</option><option>United Arab Emirates</option><option>United Kingdom</option><option>United States</option><option>Other</option></select>
+        <label for="signUpPassword">Password</label><input id="signUpPassword" name="password" type="password" autocomplete="new-password" minlength="8" placeholder="At least 8 characters" required />
+        <label for="signUpConfirm">Confirm password</label><input id="signUpConfirm" name="confirmPassword" type="password" autocomplete="new-password" minlength="8" placeholder="Re-enter your password" required />
+        <p class="auth-form-status" id="signUpStatus" role="alert" aria-live="polite"></p><button class="auth-submit" id="signupSubmit" type="submit">Send verification code <span>→</span></button>
+      </form>
+      <p class="auth-demo-note"><span>ⓘ</span> This prototype saves account details in the browser and Live app server. Use a unique demo password.</p>
+    </section>
+  </div>
+  <div class="otp-backdrop" id="resetBackdrop" hidden>
+    <section class="otp-dialog reset-dialog" role="dialog" aria-modal="true" aria-labelledby="resetTitle">
+      <button type="button" class="otp-close" id="resetClose" aria-label="Back to sign in">×</button>
+      <div class="otp-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.8"/><path d="m4 7 8 6 8-6" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></div>
+      <span class="otp-eyebrow">ACCOUNT RECOVERY</span><h2 id="resetTitle">Reset your password</h2>
+      <p id="resetDescription">Enter your account email and we’ll send a unique reset code.</p>
+      <form class="auth-form reset-form" id="resetEmailForm">
+        <label for="resetEmail">Email address</label><input id="resetEmail" type="email" autocomplete="email" maxlength="120" required placeholder="you@example.com" />
+        <button class="otp-primary" type="submit">Send reset code <span aria-hidden="true">→</span></button>
+      </form>
+      <form class="auth-form reset-form" id="resetCodeForm" hidden>
+        <label for="resetCode">Reset code</label><input id="resetCode" autocomplete="one-time-code" autocapitalize="characters" spellcheck="false" maxlength="17" placeholder="R followed by 16 characters" required />
+        <button class="otp-primary" type="submit">Verify code <span aria-hidden="true">→</span></button>
+        <button class="otp-edit" type="button" id="resetResend">Request another code</button>
+      </form>
+      <form class="auth-form reset-form" id="resetPasswordForm" hidden>
+        <label for="resetPassword">Password</label><input id="resetPassword" type="password" autocomplete="new-password" minlength="8" maxlength="200" required placeholder="At least 8 characters" />
+        <label for="resetConfirm">Confirm password</label><input id="resetConfirm" type="password" autocomplete="new-password" minlength="8" maxlength="200" required placeholder="Re-enter your password" />
+        <button class="otp-primary" type="submit">Save password <span aria-hidden="true">→</span></button>
+      </form>
+      <p class="otp-status" id="resetStatus" role="status" aria-live="polite"></p>
+      <p class="reset-support">Need help? <a href="mailto:support.hyperplay.arcade@gmail.com">Contact support</a></p>
+    </section>
+  </div>
+  <div class="otp-backdrop" id="otpBackdrop" hidden>
+    <section class="otp-dialog" role="dialog" aria-modal="true" aria-labelledby="otpTitle" aria-describedby="otpDescription">
+      <button type="button" class="otp-close" id="otpBack" aria-label="Back to registration">×</button>
+      <div class="otp-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3 4.5 6v5.3c0 4.7 3 7.8 7.5 9.7 4.5-1.9 7.5-5 7.5-9.7V6L12 3Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="m9 12 2 2 4-4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+      <span class="otp-eyebrow">ONE LAST STEP</span>
+      <h2 id="otpTitle">Verify your email</h2>
+      <p id="otpDescription">We sent a 6-digit code to <strong id="otpEmail"></strong>. Check your inbox or spam folder.</p>
+      <div class="otp-notice"><span aria-hidden="true">✦</span><span>Your account is almost ready</span></div>
+      <form id="otpForm" novalidate>
+        <div class="otp-label-row"><label for="otpDigit1">Enter verification code</label><span>6 digits</span></div>
+        <div class="otp-digits" role="group" aria-label="Six-digit email verification code">
+          <input id="otpDigit1" aria-label="Digit 1 of 6" inputmode="numeric" autocomplete="one-time-code" maxlength="1" />
+          <input aria-label="Digit 2 of 6" inputmode="numeric" autocomplete="off" maxlength="1" />
+          <input aria-label="Digit 3 of 6" inputmode="numeric" autocomplete="off" maxlength="1" />
+          <input aria-label="Digit 4 of 6" inputmode="numeric" autocomplete="off" maxlength="1" />
+          <input aria-label="Digit 5 of 6" inputmode="numeric" autocomplete="off" maxlength="1" />
+          <input aria-label="Digit 6 of 6" inputmode="numeric" autocomplete="off" maxlength="1" />
+        </div>
+        <p class="otp-timer" id="otpTimer">Code expires in <strong>05:00</strong></p>
+        <p class="otp-status" id="otpStatus" role="alert" aria-live="polite"></p>
+        <button class="otp-primary" id="otpVerify" type="submit">Verify &amp; continue <span aria-hidden="true">→</span></button>
+      </form>
+      <p class="otp-resend-line">Didn't receive a code? <button type="button" id="otpResend" disabled>Resend code</button></p>
+      <button class="otp-edit" type="button" id="otpEdit">← Change registration details</button>
+    </section>
+  </div>
+  <div class="otp-backdrop" id="otpSuccessBackdrop" hidden>
+    <section class="otp-dialog otp-success" role="dialog" aria-modal="true" aria-labelledby="otpSuccessTitle" aria-describedby="otpSuccessDescription">
+      <div class="otp-icon otp-icon-success" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="m5 12 4.5 4.5L19 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+      <span class="otp-eyebrow">YOU'RE ALL SET</span>
+      <h2 id="otpSuccessTitle">OTP verified!</h2>
+      <p id="otpSuccessDescription">Your email is verified and your account is ready. Let's get you into the game.</p>
+      <p class="otp-status" id="otpSuccessStatus" role="alert" aria-live="polite"></p>
+      <button class="otp-primary" type="button" id="otpContinue">Continue to HyperPlay <span aria-hidden="true">→</span></button>
+      <button class="otp-edit" type="button" id="otpSuccessClose">Sign in later</button>
+    </section>
+  </div>
+  <div class="pack-checkout-backdrop" id="diamondPackBackdrop" hidden>
+    <section class="pack-checkout-modal" role="dialog" aria-modal="true" aria-labelledby="diamondPackModalTitle" aria-describedby="diamondPackModalNote">
+      <button class="pack-checkout-close" id="diamondPackClose" type="button" aria-label="Close diamond pack form">×</button>
+      <span class="auth-kicker">DIAMOND PACK PAYMENT</span>
+      <h2 id="diamondPackModalTitle">Submit your payment details</h2>
+      <p class="pack-checkout-summary" id="diamondPackSummary">Selected pack</p>
+      <div class="pack-skrill-card"><span>ADMIN SKRILL ACCOUNT</span><b id="adminSkrillAccount">Not configured. Do not send a payment.</b></div>
+      <p class="pack-checkout-warning" id="diamondPackModalNote" role="note">Live only: this request is sent to the admin review queue. Diamonds are credited only after admin approval. Do not send real money or enter passwords, card details, or one-time codes.</p>
+      <form class="pack-checkout-form" id="diamondPackForm">
+        <label for="diamondPackHolderName">Real account holder name</label>
+        <input id="diamondPackHolderName" name="holderName" autocomplete="name" maxlength="80" required />
+        <label for="diamondPackPayerEmail">Your Skrill / payment account email</label>
+        <input id="diamondPackPayerEmail" name="payerEmail" type="email" autocomplete="email" maxlength="120" required />
+        <label for="diamondPackTransactionId">Transaction ID / transaction number</label>
+        <input id="diamondPackTransactionId" name="transactionId" maxlength="120" required />
+        <label for="diamondPackPaymentDetails">Payment details</label>
+        <textarea id="diamondPackPaymentDetails" name="paymentDetails" rows="3" maxlength="800" placeholder="Add a short payment note (do not include passwords, card details, or one-time codes)." required></textarea>
+        <label class="pack-checkout-confirm"><input id="diamondPackInfoConfirm" name="confirmAccuracy" type="checkbox" required /><span>I confirm these details are accurate for review. No payment is processed by this account.</span></label>
+        <p class="pack-checkout-status" id="diamondPackFormStatus" role="status" aria-live="polite"></p>
+        <button class="pack-checkout-submit" type="submit">Submit</button>
+      </form>
+    </section>
+  </div>
+  <div class="logout-backdrop transfer-backdrop" id="transferConfirmBackdrop" hidden><section class="logout-dialog transfer-dialog" role="dialog" aria-modal="true" aria-labelledby="transferConfirmTitle"><div class="transfer-icon"><svg class="diamond-svg" aria-hidden="true"><use href="#premiumDiamond"></use></svg></div><span class="auth-kicker">CONFIRM TRANSFER</span><h2 id="transferConfirmTitle">Send diamonds?</h2><p>Please check the details. The diamonds move instantly and cannot be undone.</p><dl class="transfer-summary"><div><dt>To</dt><dd><b id="transferConfirmUser">@player</b><small id="transferConfirmName">Player</small></dd></div><div><dt>Amount</dt><dd><b id="transferConfirmAmount">0 diamonds</b></dd></div><div><dt>Your balance after</dt><dd><b id="transferConfirmAfter">0 diamonds</b></dd></div></dl><div class="logout-actions transfer-actions"><button type="button" class="logout-cancel" id="transferConfirmCancel">Cancel</button><button type="button" class="transfer-confirm" id="transferConfirmOk">Confirm transfer <span>→</span></button></div></section></div>
+  <div class="logout-backdrop" id="logoutBackdrop" hidden><section class="logout-dialog" role="dialog" aria-modal="true" aria-labelledby="logoutTitle"><div class="logout-icon">↗</div><span class="auth-kicker">ACCOUNT</span><h2 id="logoutTitle">Log out of HyperPlay-Arcade?</h2><p>Your session will end. Your live profile can be used to sign in again on this browser.</p><div class="logout-actions"><button type="button" class="logout-cancel" id="logoutCancel">Stay signed in</button><button type="button" class="logout-confirm" id="logoutConfirm">Yes, log out</button></div></section></div>
+  <div class="modal-backdrop" id="modalBackdrop" hidden><section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><button class="modal-close" id="modalClose" aria-label="Close">×</button><div class="modal-symbol">✦</div><h2 id="modalTitle">Withdrawal Wallet</h2><p id="modalMessage">This demo does not process payments or transfer funds.</p><button class="primary-play" id="modalOkay">Got it</button></section></div>
+  <div class="profile-reward-backdrop" id="profileRewardBackdrop" hidden><section class="profile-reward-dialog" role="dialog" aria-modal="true" aria-labelledby="profileRewardTitle" aria-describedby="profileRewardDetail"><button class="profile-reward-close" id="profileRewardClose" type="button" aria-label="Close achievement animation">×</button><span class="profile-reward-aura" aria-hidden="true"></span><div class="profile-reward-medallion"><span class="profile-reward-rays" aria-hidden="true">✦</span><img id="profileRewardImage" src="assets/challenge-avatars/avatar-starter.webp" alt="" /></div><span class="profile-reward-eyebrow" id="profileRewardEyebrow">MILESTONE ACHIEVED</span><h2 id="profileRewardTitle">Level up!</h2><b class="profile-reward-name" id="profileRewardName"></b><p id="profileRewardDetail">Your new achievement is now on your profile.</p><button class="profile-reward-continue" id="profileRewardContinue" type="button">View my profile <span aria-hidden="true">→</span></button></section></div>
+  <div class="modal-backdrop daily-reward-backdrop" id="dailyRewardsBackdrop" hidden><section class="daily-reward-modal" role="dialog" aria-modal="true" aria-labelledby="dailyRewardsTitle" aria-describedby="dailyRewardsNote"><button class="daily-reward-close" id="dailyRewardsClose" type="button" aria-label="Close daily rewards">×</button><span class="daily-reward-kicker">SEVEN-DAY STREAK</span><h2 id="dailyRewardsTitle">Daily diamond rewards</h2><p id="dailyRewardsNote">New diamonds are available to claim every day at 12:00 AM.</p><div class="daily-reward-status" id="dailyRewardsStatus" role="status" aria-live="polite">Checking today’s reward…</div><div class="daily-reward-week" id="dailyRewardsWeek"></div></section></div>
+  <div class="modal-backdrop room-purchase-backdrop" id="roomPurchaseBackdrop" hidden><section class="room-purchase-dialog" role="dialog" aria-modal="true" aria-labelledby="roomPurchaseTitle" aria-describedby="roomPurchaseDescription"><button class="modal-close" id="roomPurchaseClose" type="button" aria-label="Close purchase confirmation">×</button><span class="auth-kicker">VIP ROOM PURCHASE</span><h2 id="roomPurchaseTitle">Purchase this room?</h2><p id="roomPurchaseDescription">Are you sure you want to purchase permanent room access?</p><div class="room-purchase-summary"><div class="room-purchase-fee"><span>Purchase fee</span><b id="roomPurchaseFee"><svg class="diamond-svg tiny-diamond" aria-hidden="true"><use href="#premiumDiamond"></use></svg> 0 diamonds</b></div><div class="room-purchase-fee"><span>Your balance</span><b id="roomPurchaseBalance">0 diamonds</b></div><div class="room-purchase-fee"><span>Balance after purchase</span><b id="roomPurchaseBalanceAfter">0 diamonds</b></div></div><ul class="room-purchase-features" id="roomPurchaseFeatures"></ul><p class="room-purchase-status" id="roomPurchaseStatus" role="status" aria-live="polite"></p><div class="logout-actions"><button class="logout-cancel" id="roomPurchaseCancel" type="button">Cancel</button><button class="logout-confirm" id="roomPurchaseConfirm" type="button">Purchase</button></div></section></div>
+  <div class="game-overlay" id="gameOverlay" hidden><section class="game-modal" id="gameModal" role="dialog" aria-modal="true" aria-labelledby="gameModalTitle"><header class="game-modal-toolbar"><span class="game-modal-kicker" id="gameModalTitle">Game preview</span><span class="game-reward-timer" id="gameRewardTimer" role="status" aria-live="off">Sign in to earn 5 diamonds every 3 minutes</span><div class="game-modal-controls"><button class="game-modal-expand" id="gameExpand" type="button" aria-label="Expand game to full width" aria-pressed="false"><span aria-hidden="true">⛶</span><b>Full width</b></button><button class="game-modal-close" id="gameClose" type="button" aria-label="Close game preview"><span aria-hidden="true">×</span><b>Close</b></button></div></header><div class="hp-sponsor hp-sponsor-modal" data-size="320x50"></div><div class="demo-stage" id="demoStage"><span class="demo-spark">✦</span><div class="demo-symbol">🎰</div><h2 id="demoTitle">Game preview</h2><p>Interactive preview</p><button id="spinDemo" class="primary-play">Spin <span>⟳</span></button></div><div class="external-game-stage" id="externalGameStage" hidden><iframe id="externalGameFrame" title="External game" referrerpolicy="no-referrer" allow="autoplay *; fullscreen *; gamepad *; picture-in-picture *" allowfullscreen sandbox="allow-scripts allow-forms allow-pointer-lock allow-popups allow-popups-to-escape-sandbox allow-presentation"></iframe><div class="external-frame-footer"><span>If the provider blocks embedding:</span><a id="externalFrameFallback" target="_blank" rel="noopener noreferrer">Open game in a new tab ↗</a></div></div><div class="external-launch-stage" id="externalLaunchStage" hidden><div><div class="external-launch-icon">↗</div><h2 id="externalGameTitle">Open game</h2><p>This game is hosted by an external provider. Continue only if you trust this provider.</p><a id="externalLaunchButton" target="_blank" rel="noopener noreferrer">Open game in new tab ↗</a></div></div></section></div>
+  <div class="adblock-bait adsbox ad-unit ad-banner adsbygoogle" id="adBlockBait" aria-hidden="true"></div>
+  <div class="adblock-gate" id="adBlockGate" hidden>
+    <section class="adblock-dialog" role="dialog" aria-modal="true" aria-labelledby="adBlockTitle" aria-describedby="adBlockDescription">
+      <div class="adblock-mark" aria-hidden="true">
+        <svg viewBox="0 0 64 64"><rect x="9" y="12" width="46" height="40" rx="9"/><path d="M9 22h46M19 17h.01M25 17h.01M31 17h.01"/><path d="M20 31h16M20 38h9M40 32l8 8m0-8-8 8"/><path d="m15 53 36-42"/></svg>
+      </div>
+      <span class="adblock-kicker">QUICK SITE CHECK</span>
+      <h2 id="adBlockTitle">Ad blocker detected</h2>
+      <p id="adBlockDescription">It looks like a content blocker is preventing this site’s sponsored placements from loading. Please allow ads for this site to continue.</p>
+      <div class="adblock-steps">
+        <div><span>01</span><p><b>Pause your blocker for this site</b><small>You only need to allow this website.</small></p></div>
+        <div><span>02</span><p><b>We’ll check again automatically</b><small>Or use the button below to recheck now.</small></p></div>
+      </div>
+      <button class="adblock-recheck" id="adBlockRetry" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 7v5h-5M4 17v-5h5"/><path d="M6.1 9a7 7 0 0 1 11.6-2L20 12M4 12l2.3 5a7 7 0 0 0 11.6-2"/></svg> I’ve allowed ads — check again</button>
+      <p class="adblock-status" id="adBlockStatus" role="status" aria-live="polite">This page will unlock as soon as the check passes.</p>
+      <p class="adblock-privacy">This check only looks for a blocked page element. It doesn’t read your extensions or browsing data.</p>
+    </section>
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,270 @@
+{
+  "games": [
+    {
+      "id": "hammer-vulcan",
+      "name": "Hammer of Vulcan",
+      "provider": "Pragmatic Play",
+      "img": "hammer-vulcan.webp",
+      "desc": "Forge your fortune in a volcanic world of fiery spins, ancient treasures and powerful wins.",
+      "rating": "4.8",
+      "users": 241,
+      "category": "Slots",
+      "related": false
+    },
+    {
+      "id": "magmas",
+      "name": "Magmas",
+      "provider": "Pragmatic Play",
+      "img": "magmas.webp",
+      "desc": "Journey beneath the mountains and uncover a glowing world of molten rewards.",
+      "rating": "4.7",
+      "users": 186,
+      "category": "Slots",
+      "related": false
+    },
+    {
+      "id": "christmas-carol",
+      "name": "Christmas Carol Megaways",
+      "provider": "Pragmatic Play",
+      "img": "christmas-carol.webp",
+      "desc": "A festive classic gets a magical spin with win-filled holiday reels.",
+      "rating": "4.9",
+      "users": 153,
+      "category": "Slots",
+      "related": false
+    },
+    {
+      "id": "hammer-vulcan-alt",
+      "name": "Hammer of Vulcan",
+      "provider": "Pragmatic Play",
+      "img": "hammer-vulcan-alt.webp",
+      "desc": "Step into the arena and test your luck with this fan-favorite slot.",
+      "rating": "4.8",
+      "users": 241,
+      "category": "Slots",
+      "related": false
+    },
+    {
+      "id": "fat-drac",
+      "name": "Fat Drac",
+      "provider": "Evoplay",
+      "img": "fat-drac.webp",
+      "desc": "Meet the mischievous vampire in a colorful adventure packed with surprises.",
+      "rating": "4.7",
+      "users": 302,
+      "category": "Slots",
+      "related": false
+    },
+    {
+      "id": "rabbits",
+      "name": "Rabbits",
+      "provider": "Pragmatic Play",
+      "img": "rabbits.webp",
+      "desc": "Hop into a playful woodland game full of lucky turns and charming characters.",
+      "rating": "4.6",
+      "users": 278,
+      "category": "Slots",
+      "related": false
+    },
+    {
+      "id": "chicken-drop",
+      "name": "Chicken Drop",
+      "provider": "Evoplay",
+      "img": "chicken-drop.webp",
+      "desc": "A farmyard favorite where every round brings a new chance to win.",
+      "rating": "4.8",
+      "users": 264,
+      "category": "Slots",
+      "related": false
+    },
+    {
+      "id": "chicken-chase",
+      "name": "Chicken Chase",
+      "provider": "Evoplay",
+      "img": "chicken-chase.webp",
+      "desc": "Chase golden rewards in a lively adventure with a cast of cheeky characters.",
+      "rating": "4.7",
+      "users": 197,
+      "category": "Slots",
+      "related": false
+    },
+    {
+      "id": "knight-king",
+      "name": "The Knight King",
+      "provider": "Pragmatic Play",
+      "img": "knight-king.webp",
+      "desc": "Take up your sword and set off on a cinematic quest for legendary treasure.",
+      "rating": "4.9",
+      "users": 315,
+      "category": "Slots",
+      "related": false
+    },
+    {
+      "id": "dinopolis",
+      "name": "Dinopolis",
+      "provider": "Evoplay",
+      "img": "dinopolis.webp",
+      "desc": "Travel back to a dazzling prehistoric city where dinosaurs rule the reels.",
+      "rating": "4.8",
+      "users": 229,
+      "category": "Slots",
+      "related": false
+    },
+    {
+      "id": "mighty-masks",
+      "name": "Mighty Masks",
+      "provider": "Nudgereels",
+      "img": "mighty-masks.webp",
+      "desc": "Uncover ancient masks and mysterious powers in this richly illustrated slot.",
+      "rating": "4.6",
+      "users": 176,
+      "category": "Slots",
+      "related": false
+    },
+    {
+      "id": "blazer-ra",
+      "name": "Blazer Ra",
+      "provider": "Pragmatic Play",
+      "img": "blazer-ra.webp",
+      "desc": "The sun god calls: discover an ancient Egyptian world of bright rewards.",
+      "rating": "4.8",
+      "users": 205,
+      "category": "Slots",
+      "related": false
+    },
+    {
+      "id": "great-pigby",
+      "name": "The Great Pigby",
+      "provider": "Megaways",
+      "img": "great-pigby.webp",
+      "desc": "A charming storybook adventure with a very lucky little pig.",
+      "rating": "4.7",
+      "users": 298,
+      "category": "Slots",
+      "related": false
+    },
+    {
+      "id": "aztecon",
+      "name": "Aztecon: Ghost Cluster",
+      "provider": "Evoplay",
+      "img": "aztecon.webp",
+      "desc": "Explore a lost jungle temple and uncover the secrets hidden within.",
+      "rating": "4.9",
+      "users": 187,
+      "category": "Slots",
+      "related": false
+    },
+    {
+      "id": "captain-glum",
+      "name": "Captain Glum: Pirate Hunter",
+      "provider": "Pragmatic Play",
+      "img": "captain-glum.webp",
+      "desc": "Set sail on a high-seas adventure in pursuit of a legendary pirate bounty.",
+      "rating": "4.7",
+      "users": 263,
+      "category": "Slots",
+      "related": false
+    },
+    {
+      "id": "dog-house",
+      "name": "The Dog House Multihold",
+      "provider": "Pragmatic Play",
+      "img": "dog-house.webp",
+      "desc": "A playful canine adventure with big personality and bonus-packed action.",
+      "rating": "4.8",
+      "users": 334,
+      "category": "Slots",
+      "related": false
+    },
+    {
+      "id": "buffalo-5",
+      "name": "Buffalo 5",
+      "provider": "Pragmatic Play",
+      "img": "buffalo-5.webp",
+      "desc": "Explore the wild frontier and discover a classic slot packed with nature.",
+      "rating": "4.8",
+      "users": 246,
+      "category": "Slots",
+      "related": false
+    },
+    {
+      "id": "buster-bones",
+      "name": "Buster Bones",
+      "provider": "Evoplay",
+      "img": "buster-bones.webp",
+      "desc": "A bold western story with colorful characters and a treasure-filled trail.",
+      "rating": "4.6",
+      "users": 212,
+      "category": "Slots",
+      "related": false
+    },
+    {
+      "id": "cycle-luck",
+      "name": "Cycle of Luck",
+      "provider": "Evoplay",
+      "img": "cycle-luck.webp",
+      "desc": "Spin into a bright fantasy world where every turn can bring a lucky surprise.",
+      "category": "Slots",
+      "related": true
+    },
+    {
+      "id": "northern-temple",
+      "name": "Northern Temple",
+      "provider": "Evoplay",
+      "img": "northern-temple.webp",
+      "desc": "Discover an ancient temple and its hidden rewards in this wintry adventure.",
+      "category": "Slots",
+      "related": true
+    },
+    {
+      "id": "funny-hunting",
+      "name": "Funny Hunting",
+      "provider": "Evoplay",
+      "img": "funny-hunting.webp",
+      "desc": "A playful hunt through a colorful world full of cheerful characters.",
+      "category": "Slots",
+      "related": true
+    },
+    {
+      "id": "blessed-flame",
+      "name": "Blessed Flame",
+      "provider": "Evoplay",
+      "img": "blessed-flame.webp",
+      "desc": "Enter a magical realm of bright fire, mythical creatures and rewarding spins.",
+      "category": "Slots",
+      "related": true
+    },
+    {
+      "id": "lucky-crumbling",
+      "name": "Lucky Crumbling",
+      "provider": "Evoplay",
+      "img": "lucky-crumbling.webp",
+      "desc": "Find your way through a glowing arcade adventure and reveal lucky combinations.",
+      "category": "Slots",
+      "related": true
+    },
+    {
+      "id": "curse-pharaoh",
+      "name": "Curse of the Pharaoh",
+      "provider": "Evoplay",
+      "img": "curse-pharaoh.webp",
+      "desc": "Uncover the secrets of an ancient ruler in a treasure-filled desert.",
+      "category": "Slots",
+      "related": true
+    },
+    {
+      "id": "shadow-luxor",
+      "name": "Shadow of Luxor",
+      "provider": "Evoplay",
+      "img": "shadow-luxor.webp",
+      "desc": "Journey through the shadows of Luxor and search for a legendary prize.",
+      "category": "Slots",
+      "related": true
+    }
+  ],
+  "categories": [
+    "Slots",
+    "Table Games",
+    "Instant"
+  ]
+}

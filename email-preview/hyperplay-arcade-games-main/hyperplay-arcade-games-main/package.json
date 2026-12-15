@@ -1,0 +1,18 @@
+{
+  "name": "hyperplay-arcade-netlify",
+  "version": "2.0.0",
+  "private": true,
+  "description": "HyperPlay-Arcade on Netlify (static site + Netlify Functions + Netlify Blobs)",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node scripts/test-local.mjs && node scripts/test-otp.mjs && node scripts/test-presence.mjs && node scripts/test-referrals.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@netlify/blobs": "^11.1.12",
+    "@netlify/functions": "^6.2.0",
+    "sql.js": "^1.17.0"
+  }
+}
