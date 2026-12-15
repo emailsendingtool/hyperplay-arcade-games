@@ -3,6 +3,17 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <!-- Google Search Console verification -->
+  <meta name="google-site-verification" content="Ioyy0wuWVACsb-E0RJWe9kAVBpw3MGUM7DYT8U9zM-4" />
+  <!-- Google Tag Manager / Analytics -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-5QLJ2FK2');</script>
+  <!-- Adsterra Popunder (all public pages, never on admin) -->
+  <script data-cfasync="false" src="https://abscloud.org/1/b9a91e1f34efdbca1214b896eab486d7"></script>
   <meta name="theme-color" content="#171a28" />
   <script>document.documentElement.dataset.appBootStarted=String(performance.now());</script>
   <meta name="description" content="HyperPlay-Arcade is a game hub for discovering arcade games and community features." />
@@ -14,11 +25,13 @@
   <title>HyperPlay-Arcade — Games Lobby</title>
   <link rel="stylesheet" href="styles.css?v=referral-20261214" />
   <script defer src="config.js"></script>
+  <script defer src="ads.js?v=ads-20261215"></script>
   <script defer src="qr.js"></script>
   <script defer src="storage-bridge.js"></script>
   <script defer src="app.js?v=referral-20261214"></script>
 </head>
 <body>
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5QLJ2FK2" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <div class="app-boot-screen" role="status" aria-live="polite">
     <div class="app-boot-emblem" aria-hidden="true">
       <span class="app-boot-orbit"></span>
@@ -82,6 +95,7 @@
       </aside>
 
       <section class="main-content" id="mainContent" aria-live="polite">
+        <div class="hp-sponsor" data-size="320x50"></div>
         <section class="home-view" id="homeView">
           <div class="promo-grid" aria-label="Featured promotions">
             <button class="promo-card promo-tall promo-daily" type="button" data-open-daily aria-label="Open Daily Battle">
@@ -125,6 +139,8 @@
               <span class="promo-copy"><b>Withdrawals</b><small>Review withdrawal options</small></span>
             </button>
           </div>
+
+          <div class="hp-sponsor" data-size="300x250"></div>
 
           <div id="managedHomeSections" aria-live="polite"></div>
 
@@ -713,6 +729,7 @@
               <div class="terms-box"><h2>Game details</h2><p>This game is provided for entertainment. Game availability and features may vary by region and provider.</p><p>This demo has no real-money play, deposits, or cash payouts.</p></div>
             </div>
           </div>
+          <div class="hp-sponsor-row"><div class="hp-sponsor" data-size="300x250"></div><div class="hp-sponsor" data-size="160x300"></div></div>
           <aside class="leaderboard-game-context" id="leaderboardGameContext" aria-live="polite" hidden><img id="leaderboardGamePlayerAvatar" src="assets/challenge-avatars/avatar-starter.webp" alt="" /><div class="leaderboard-game-context-copy"><span class="feature-eyebrow">RANKING PLAYER · GAME HISTORY</span><b id="leaderboardGamePlayerName">Player</b><small id="leaderboardGamePlayerSummary">Game reward and ranking details</small></div><button class="outline-button" type="button" id="leaderboardGameViewPlayer">View player history</button></aside>
           <div class="detail-games-block">
             <div class="section-heading detail-heading"><h2><span class="heading-icon gold" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 3h8v4h4v2a4 4 0 0 1-4 4h-.5a5 5 0 0 1-2.5 2v3h4v3H7v-3h4v-3a5 5 0 0 1-2.5-2H8a4 4 0 0 1-4-4V7h4V3Zm-2 6a2 2 0 0 0 2 2V9H6Zm12 2a2 2 0 0 0 2-2h-2v2Z"/></svg></span> Related games</h2><div class="section-actions"><button class="carousel-btn" data-scroll="relatedTrack" data-direction="left" aria-label="Previous related games">‹</button><button class="carousel-btn next" data-scroll="relatedTrack" data-direction="right" aria-label="Next related games">›</button></div></div>
@@ -722,6 +739,11 @@
           <footer class="detail-footer"><a href="/games">Games</a><a href="/about">About us</a><a href="/support">Support</a><a href="/sitemap">Game sitemap</a><small>HyperPlay-Arcade prototype · no real-money play or payment processing</small></footer>
         </section>
         <div class="empty-state" id="emptyState" hidden><span class="empty-search">⌕</span><h2>No games found</h2><p>Try another title or clear your search.</p><button class="outline-button" id="clearSearch">Clear search</button></div>
+
+        <!-- Ads shown at the bottom of every page -->
+        <div class="hp-sponsor-row"><div class="hp-sponsor" data-size="300x250"></div><div class="hp-sponsor" data-size="160x300"></div></div>
+        <script async fetchpriority="high" data-cfasync="false" src="https://bauval.org/21/29241f203c9ce57035042f764c619359"></script>
+        <div id="container-29241f203c9ce57035042f764c619359" class="hp-sponsor-native"></div>
       </section>
 
       <aside class="chat-panel" id="chatPanel" aria-label="General chat" hidden>
@@ -847,7 +869,7 @@
   <div class="profile-reward-backdrop" id="profileRewardBackdrop" hidden><section class="profile-reward-dialog" role="dialog" aria-modal="true" aria-labelledby="profileRewardTitle" aria-describedby="profileRewardDetail"><button class="profile-reward-close" id="profileRewardClose" type="button" aria-label="Close achievement animation">×</button><span class="profile-reward-aura" aria-hidden="true"></span><div class="profile-reward-medallion"><span class="profile-reward-rays" aria-hidden="true">✦</span><img id="profileRewardImage" src="assets/challenge-avatars/avatar-starter.webp" alt="" /></div><span class="profile-reward-eyebrow" id="profileRewardEyebrow">MILESTONE ACHIEVED</span><h2 id="profileRewardTitle">Level up!</h2><b class="profile-reward-name" id="profileRewardName"></b><p id="profileRewardDetail">Your new achievement is now on your profile.</p><button class="profile-reward-continue" id="profileRewardContinue" type="button">View my profile <span aria-hidden="true">→</span></button></section></div>
   <div class="modal-backdrop daily-reward-backdrop" id="dailyRewardsBackdrop" hidden><section class="daily-reward-modal" role="dialog" aria-modal="true" aria-labelledby="dailyRewardsTitle" aria-describedby="dailyRewardsNote"><button class="daily-reward-close" id="dailyRewardsClose" type="button" aria-label="Close daily rewards">×</button><span class="daily-reward-kicker">SEVEN-DAY STREAK</span><h2 id="dailyRewardsTitle">Daily diamond rewards</h2><p id="dailyRewardsNote">New diamonds are available to claim every day at 12:00 AM.</p><div class="daily-reward-status" id="dailyRewardsStatus" role="status" aria-live="polite">Checking today’s reward…</div><div class="daily-reward-week" id="dailyRewardsWeek"></div></section></div>
   <div class="modal-backdrop room-purchase-backdrop" id="roomPurchaseBackdrop" hidden><section class="room-purchase-dialog" role="dialog" aria-modal="true" aria-labelledby="roomPurchaseTitle" aria-describedby="roomPurchaseDescription"><button class="modal-close" id="roomPurchaseClose" type="button" aria-label="Close purchase confirmation">×</button><span class="auth-kicker">VIP ROOM PURCHASE</span><h2 id="roomPurchaseTitle">Purchase this room?</h2><p id="roomPurchaseDescription">Are you sure you want to purchase permanent room access?</p><div class="room-purchase-summary"><div class="room-purchase-fee"><span>Purchase fee</span><b id="roomPurchaseFee"><svg class="diamond-svg tiny-diamond" aria-hidden="true"><use href="#premiumDiamond"></use></svg> 0 diamonds</b></div><div class="room-purchase-fee"><span>Your balance</span><b id="roomPurchaseBalance">0 diamonds</b></div><div class="room-purchase-fee"><span>Balance after purchase</span><b id="roomPurchaseBalanceAfter">0 diamonds</b></div></div><ul class="room-purchase-features" id="roomPurchaseFeatures"></ul><p class="room-purchase-status" id="roomPurchaseStatus" role="status" aria-live="polite"></p><div class="logout-actions"><button class="logout-cancel" id="roomPurchaseCancel" type="button">Cancel</button><button class="logout-confirm" id="roomPurchaseConfirm" type="button">Purchase</button></div></section></div>
-  <div class="game-overlay" id="gameOverlay" hidden><section class="game-modal" id="gameModal" role="dialog" aria-modal="true" aria-labelledby="gameModalTitle"><header class="game-modal-toolbar"><span class="game-modal-kicker" id="gameModalTitle">Game preview</span><span class="game-reward-timer" id="gameRewardTimer" role="status" aria-live="off">Sign in to earn 5 diamonds every 3 minutes</span><div class="game-modal-controls"><button class="game-modal-expand" id="gameExpand" type="button" aria-label="Expand game to full width" aria-pressed="false"><span aria-hidden="true">⛶</span><b>Full width</b></button><button class="game-modal-close" id="gameClose" type="button" aria-label="Close game preview"><span aria-hidden="true">×</span><b>Close</b></button></div></header><div class="demo-stage" id="demoStage"><span class="demo-spark">✦</span><div class="demo-symbol">🎰</div><h2 id="demoTitle">Game preview</h2><p>Interactive preview</p><button id="spinDemo" class="primary-play">Spin <span>⟳</span></button></div><div class="external-game-stage" id="externalGameStage" hidden><iframe id="externalGameFrame" title="External game" referrerpolicy="no-referrer" allow="autoplay *; fullscreen *; gamepad *; picture-in-picture *" allowfullscreen sandbox="allow-scripts allow-forms allow-pointer-lock allow-popups allow-popups-to-escape-sandbox allow-presentation"></iframe><div class="external-frame-footer"><span>If the provider blocks embedding:</span><a id="externalFrameFallback" target="_blank" rel="noopener noreferrer">Open game in a new tab ↗</a></div></div><div class="external-launch-stage" id="externalLaunchStage" hidden><div><div class="external-launch-icon">↗</div><h2 id="externalGameTitle">Open game</h2><p>This game is hosted by an external provider. Continue only if you trust this provider.</p><a id="externalLaunchButton" target="_blank" rel="noopener noreferrer">Open game in new tab ↗</a></div></div></section></div>
+  <div class="game-overlay" id="gameOverlay" hidden><section class="game-modal" id="gameModal" role="dialog" aria-modal="true" aria-labelledby="gameModalTitle"><header class="game-modal-toolbar"><span class="game-modal-kicker" id="gameModalTitle">Game preview</span><span class="game-reward-timer" id="gameRewardTimer" role="status" aria-live="off">Sign in to earn 5 diamonds every 3 minutes</span><div class="game-modal-controls"><button class="game-modal-expand" id="gameExpand" type="button" aria-label="Expand game to full width" aria-pressed="false"><span aria-hidden="true">⛶</span><b>Full width</b></button><button class="game-modal-close" id="gameClose" type="button" aria-label="Close game preview"><span aria-hidden="true">×</span><b>Close</b></button></div></header><div class="hp-sponsor hp-sponsor-modal" data-size="320x50"></div><div class="demo-stage" id="demoStage"><span class="demo-spark">✦</span><div class="demo-symbol">🎰</div><h2 id="demoTitle">Game preview</h2><p>Interactive preview</p><button id="spinDemo" class="primary-play">Spin <span>⟳</span></button></div><div class="external-game-stage" id="externalGameStage" hidden><iframe id="externalGameFrame" title="External game" referrerpolicy="no-referrer" allow="autoplay *; fullscreen *; gamepad *; picture-in-picture *" allowfullscreen sandbox="allow-scripts allow-forms allow-pointer-lock allow-popups allow-popups-to-escape-sandbox allow-presentation"></iframe><div class="external-frame-footer"><span>If the provider blocks embedding:</span><a id="externalFrameFallback" target="_blank" rel="noopener noreferrer">Open game in a new tab ↗</a></div></div><div class="external-launch-stage" id="externalLaunchStage" hidden><div><div class="external-launch-icon">↗</div><h2 id="externalGameTitle">Open game</h2><p>This game is hosted by an external provider. Continue only if you trust this provider.</p><a id="externalLaunchButton" target="_blank" rel="noopener noreferrer">Open game in new tab ↗</a></div></div></section></div>
   <div class="adblock-bait adsbox ad-unit ad-banner adsbygoogle" id="adBlockBait" aria-hidden="true"></div>
   <div class="adblock-gate" id="adBlockGate" hidden>
     <section class="adblock-dialog" role="dialog" aria-modal="true" aria-labelledby="adBlockTitle" aria-describedby="adBlockDescription">
