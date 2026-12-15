@@ -32,28 +32,39 @@
   style.textContent = css;
   document.head.appendChild(style);
 
-  function bannerDoc(b) {
-    return '<!doctype html><html><head><meta charset="utf-8"><base target="_blank">' +
-      '<style>html,body{margin:0;padding:0;background:transparent;overflow:hidden}</style></head><body>' +
-      '<script>atOptions={"key":"' + b.key + '","format":"iframe","height":' + b.h + ',"width":' + b.w + ',"params":{}};<\/script>' +
-      '<script data-cfasync="false" src="https://bauval.org/22/' + b.key + '"><\/script></body></html>';
+  // Banners are injected straight into the page (not into an srcdoc iframe), so the ad network sees the real
+  // site URL. They load one after another because each script reads the global `atOptions` when it runs.
+  var queue = [], busy = false;
+
+  function pump() {
+    if (busy || !queue.length) return;
+    busy = true;
+    var el = queue.shift();
+    var b = BANNERS[el.getAttribute('data-size')];
+    var finished = false;
+    function next() {
+      if (finished) return;
+      finished = true;
+      setTimeout(function () { busy = false; pump(); }, 300);
+    }
+    window.atOptions = { key: b.key, format: 'iframe', height: b.h, width: b.w, params: {} };
+    var sc = document.createElement('script');
+    sc.async = true;
+    sc.setAttribute('data-cfasync', 'false');
+    sc.src = 'https://bauval.org/22/' + b.key;
+    sc.onload = next;
+    sc.onerror = next;
+    setTimeout(next, 5000);
+    el.style.minHeight = b.h + 'px';
+    el.appendChild(sc);
   }
 
   function render(el) {
     if (el.__hpLoaded) return;
-    var b = BANNERS[el.getAttribute('data-size')];
-    if (!b) return;
+    if (!BANNERS[el.getAttribute('data-size')]) return;
     el.__hpLoaded = true;
-    var f = document.createElement('iframe');
-    f.width = b.w; f.height = b.h;
-    f.scrolling = 'no';
-    f.setAttribute('title', 'Advertisement');
-    f.setAttribute('loading', 'lazy');
-    f.setAttribute('referrerpolicy', 'no-referrer-when-downgrade');
-    f.style.width = b.w + 'px'; f.style.height = b.h + 'px';
-    f.srcdoc = bannerDoc(b);
-    el.style.minHeight = b.h + 'px';
-    el.appendChild(f);
+    queue.push(el);
+    pump();
   }
 
   var io = ('IntersectionObserver' in window) ? new IntersectionObserver(function (entries) {
