@@ -3,3 +3,7 @@ node_modules/
 .netlify/
 *.db
 *.db-*
+
+email-preview/hyperplay-arcade-games-main/
+email-preview/*.zip
+ADS-FIX-NOTES.md

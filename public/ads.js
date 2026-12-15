@@ -17,10 +17,6 @@
 
   var css = [
     '.hp-sponsor{display:block;margin:14px auto;max-width:100%;text-align:center;line-height:0;overflow:hidden}',
-    '.hp-sponsor[data-size="300x250"]{min-height:250px}',
-    '.hp-sponsor[data-size="160x300"]{min-height:300px}',
-    '.hp-sponsor[data-size="320x50"]{min-height:50px}',
-    '.hp-sponsor::before{content:"Advertisement";display:block;color:#9aa5b8;font:10px/16px system-ui,sans-serif;letter-spacing:.04em}',
     '.hp-sponsor iframe{border:0;display:block;margin:0 auto;max-width:100%;background:transparent}',
     '.hp-sponsor-row{display:flex;flex-wrap:wrap;align-items:flex-start;justify-content:center;gap:16px;margin:16px auto;max-width:100%}',
     '.hp-sponsor-row .hp-sponsor{margin:0}',
@@ -36,27 +32,39 @@
   style.textContent = css;
   document.head.appendChild(style);
 
-  // Parser-inserted scripts support ad tags that use document.write. Each placement
-  // gets its own document and atOptions, so different sizes cannot overwrite one
-  // another and a late ad response cannot replace the application document.
+  // Banners are injected straight into the page (not into an srcdoc iframe), so the ad network sees the real
+  // site URL. They load one after another because each script reads the global `atOptions` when it runs.
+  var queue = [], busy = false;
+
+  function pump() {
+    if (busy || !queue.length) return;
+    busy = true;
+    var el = queue.shift();
+    var b = BANNERS[el.getAttribute('data-size')];
+    var finished = false;
+    function next() {
+      if (finished) return;
+      finished = true;
+      setTimeout(function () { busy = false; pump(); }, 300);
+    }
+    window.atOptions = { key: b.key, format: 'iframe', height: b.h, width: b.w, params: {} };
+    var sc = document.createElement('script');
+    sc.async = true;
+    sc.setAttribute('data-cfasync', 'false');
+    sc.src = 'https://bauval.org/22/' + b.key;
+    sc.onload = next;
+    sc.onerror = next;
+    setTimeout(next, 5000);
+    el.style.minHeight = b.h + 'px';
+    el.appendChild(sc);
+  }
+
   function render(el) {
     if (el.__hpLoaded) return;
-    var b = BANNERS[el.getAttribute('data-size')];
-    if (!b) return;
+    if (!BANNERS[el.getAttribute('data-size')]) return;
     el.__hpLoaded = true;
-    var frame = document.createElement('iframe');
-    frame.width = String(b.w);
-    frame.height = String(b.h);
-    frame.title = 'Advertisement';
-    frame.scrolling = 'no';
-    frame.setAttribute('frameborder', '0');
-    var opts = JSON.stringify({ key: b.key, format: 'iframe', height: b.h, width: b.w, params: {} });
-    frame.srcdoc = '<!doctype html><html><head><meta charset="utf-8">' +
-      '<style>html,body{margin:0;padding:0;overflow:hidden;background:transparent}</style></head><body>' +
-      '<script>var atOptions=' + opts + ';<\/script>' +
-      '<script data-cfasync="false" src="https://bauval.org/22/' + b.key + '"><\/script>' +
-      '</body></html>';
-    el.appendChild(frame);
+    queue.push(el);
+    pump();
   }
 
   var io = ('IntersectionObserver' in window) ? new IntersectionObserver(function (entries) {
