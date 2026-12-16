@@ -17,6 +17,9 @@
 
   var css = [
     '.hp-sponsor{display:block;margin:14px auto;max-width:100%;text-align:center;line-height:0;overflow:hidden}',
+    '.hp-sponsor[data-size="320x50"]{min-height:50px}',
+    '.hp-sponsor[data-size="300x250"]{min-height:250px}',
+    '.hp-sponsor[data-size="160x300"]{min-height:300px}',
     '.hp-sponsor iframe{border:0;display:block;margin:0 auto;max-width:100%;background:transparent}',
     '.hp-sponsor-row{display:flex;flex-wrap:wrap;align-items:flex-start;justify-content:center;gap:16px;margin:16px auto;max-width:100%}',
     '.hp-sponsor-row .hp-sponsor{margin:0}',
@@ -32,62 +35,53 @@
   style.textContent = css;
   document.head.appendChild(style);
 
-  // Banners are injected straight into the page (not into an srcdoc iframe), so the ad network sees the real
-  // site URL. They load one after another because each script reads the global `atOptions` when it runs.
-  var queue = [], busy = false;
-
-  function pump() {
-    if (busy || !queue.length) return;
-    busy = true;
-    var el = queue.shift();
-    var b = BANNERS[el.getAttribute('data-size')];
-    var finished = false;
-    function next() {
-      if (finished) return;
-      finished = true;
-      setTimeout(function () { busy = false; pump(); }, 300);
-    }
-    window.atOptions = { key: b.key, format: 'iframe', height: b.h, width: b.w, params: {} };
-    var sc = document.createElement('script');
-    sc.async = true;
-    sc.setAttribute('data-cfasync', 'false');
-    sc.src = 'https://bauval.org/22/' + b.key;
-    sc.onload = next;
-    sc.onerror = next;
-    setTimeout(next, 5000);
-    el.style.minHeight = b.h + 'px';
-    el.appendChild(sc);
-  }
-
+  // Use a parser-inserted provider script in a separate frame for each placement.
+  // This keeps document.write and the provider's global atOptions out of the SPA.
   function render(el) {
     if (el.__hpLoaded) return;
-    if (!BANNERS[el.getAttribute('data-size')]) return;
+    var b = BANNERS[el.getAttribute('data-size')];
+    if (!b) return;
     el.__hpLoaded = true;
-    queue.push(el);
-    pump();
+    var frame = document.createElement('iframe');
+    frame.title = 'Advertisement';
+    frame.width = String(b.w);
+    frame.height = String(b.h);
+    frame.scrolling = 'no';
+    frame.setAttribute('referrerpolicy', 'strict-origin-when-cross-origin');
+    var options = JSON.stringify({ key: b.key, format: 'iframe', height: b.h, width: b.w, params: {} });
+    var src = 'https://bauval.org/22/' + b.key;
+    frame.srcdoc = '<!doctype html><html><head><meta name="viewport" content="width=device-width,initial-scale=1">' +
+      '<style>html,body{margin:0;padding:0;overflow:hidden}</style></head><body>' +
+      '<script>var atOptions=' + options + ';<\/script>' +
+      '<script data-cfasync="false" src="' + src + '"><\/script></body></html>';
+    el.appendChild(frame);
   }
 
   var io = ('IntersectionObserver' in window) ? new IntersectionObserver(function (entries) {
-    entries.forEach(function (en) {
-      if (en.isIntersecting) { io.unobserve(en.target); render(en.target); }
+    entries.forEach(function (entry) {
+      if (entry.isIntersecting) { io.unobserve(entry.target); render(entry.target); }
     });
   }, { rootMargin: '200px' }) : null;
 
+  function observe(el) {
+    if (el.__hpSeen || !BANNERS[el.getAttribute('data-size')]) return;
+    el.__hpSeen = true;
+    if (io) io.observe(el); else render(el);
+  }
+
   function scan(root) {
-    var list = (root || document).querySelectorAll('.hp-sponsor[data-size]');
-    for (var i = 0; i < list.length; i++) {
-      var el = list[i];
-      if (el.__hpSeen) continue;
-      el.__hpSeen = true;
-      if (io) io.observe(el); else render(el);
-    }
+    if (root.nodeType === 1 && root.matches('.hp-sponsor[data-size]')) observe(root);
+    if (root.querySelectorAll) root.querySelectorAll('.hp-sponsor[data-size]').forEach(observe);
   }
 
   function boot() {
     scan(document);
-    // Slots added later by the single-page app
     if ('MutationObserver' in window) {
-      new MutationObserver(function () { scan(document); }).observe(document.body, { childList: true, subtree: true });
+      new MutationObserver(function (changes) {
+        changes.forEach(function (change) {
+          change.addedNodes.forEach(function (node) { if (node.nodeType === 1) scan(node); });
+        });
+      }).observe(document.body, { childList: true, subtree: true });
     }
     inAppTip();
   }
@@ -116,7 +110,7 @@
     copy.type = 'button'; copy.textContent = 'Copy link';
     copy.onclick = function () {
       function done() { copy.textContent = 'Copied ✓'; }
-      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(url).then(done, done);
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(url).then(done, function () { copy.textContent = 'Copy failed'; });
       else { var t = document.createElement('textarea'); t.value = url; document.body.appendChild(t); t.select(); try { document.execCommand('copy'); } catch (e) {} t.remove(); done(); }
     };
     bar.appendChild(copy);
