@@ -2753,52 +2753,6 @@
     } catch(e) { field.focus(); field.select(); showToast('Link selected — copy it to share'); }
   }
   function showToast(message){const t=$('#toast');t.textContent=message;t.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>t.classList.remove('show'),2400);}
-  let adBlockFocusReturn=null, adBlockDetected=false;
-  function ensureAdBlockBait(){
-    let bait=$('#adBlockBait');
-    if(!bait){
-      bait=document.createElement('div');
-      bait.id='adBlockBait';
-      bait.className='adblock-bait adsbox ad-unit ad-banner adsbygoogle';
-      bait.setAttribute('aria-hidden','true');
-      document.body.appendChild(bait);
-    }
-    return bait;
-  }
-  function setAdBlockGate(active,message=''){
-    const gate=$('#adBlockGate'), app=$('#app');
-    if(active){
-      if(gate.hidden){
-        adBlockDetected=true;
-        adBlockFocusReturn=document.activeElement;
-        gate.hidden=false;
-        app.inert=true;
-        app.setAttribute('aria-hidden','true');
-        document.body.classList.add('adblock-active');
-        requestAnimationFrame(()=>$('#adBlockRetry').focus());
-      }
-      if(message) $('#adBlockStatus').textContent=message;
-      return;
-    }
-    if(!gate.hidden){
-      gate.hidden=true;
-      app.inert=false;
-      app.removeAttribute('aria-hidden');
-      document.body.classList.remove('adblock-active');
-      const previous=adBlockFocusReturn;
-      if(previous&&previous!==document.body&&previous.isConnected&&!previous.closest('[inert]')) previous.focus({preventScroll:true});
-      adBlockFocusReturn=null;
-      if(adBlockDetected) showToast('Thanks for supporting HyperPlay-Arcade');
-      adBlockDetected=false;
-    }
-  }
-  function checkAdBlocker(){
-    const bait=ensureAdBlockBait(), style=getComputedStyle(bait), rect=bait.getBoundingClientRect();
-    const blocked=!document.body.contains(bait)||style.display==='none'||style.visibility==='hidden'||Number(style.opacity)===0||bait.offsetWidth<8||bait.offsetHeight<8||rect.width<8||rect.height<8;
-    if(blocked) setAdBlockGate(true,'The page is paused until this check can see the ad slot. Turn off blocking for this site, then recheck.');
-    else setAdBlockGate(false);
-    return blocked;
-  }
   function filterGames(){
     const query=normalizeSearchText(search.value);
     const filtered=games.filter(game=>matchesSearchText(`${game.name} ${game.provider} ${game.category} ${(game.secondaryCategories||[]).join(' ')}`,query));
@@ -2889,12 +2843,6 @@
   search.addEventListener('input',()=>{if(!gamesView.hidden){catalogPage=1;$('#catalogSearch').value=search.value;renderCatalog();}else if(detailView.hidden&&aboutView.hidden&&exchangeView.hidden&&referView.hidden&&profileView.hidden&&messagesView.hidden&&rankView.hidden&&vipView.hidden&&supportView.hidden&&vipRoomPage.hidden&&demoGameView.hidden)filterGames();});
   $('#catalogSearch').addEventListener('input',e=>{search.value=e.currentTarget.value;catalogPage=1;renderCatalog();});
   $('#focusSearch').addEventListener('click',()=>(gamesView.hidden?search:$('#catalogSearch')).focus());
-  $('#adBlockRetry').addEventListener('click',()=>{
-    $('#adBlockStatus').textContent='Checking the ad slot…';
-    window.setTimeout(checkAdBlocker,180);
-  });
-  window.setTimeout(checkAdBlocker,500);
-  window.setInterval(checkAdBlocker,2000);
   $('#referralLink').value=getReferralLink();
   $('#referralLink').addEventListener('click',e=>e.currentTarget.select());
   $('#referralPagination').addEventListener('click',event=>{const button=event.target.closest('[data-referral-page]');if(button&&!button.disabled)renderReferralDashboard(Number(button.dataset.referralPage));});
@@ -3343,7 +3291,7 @@
   $('#mobileMenu').addEventListener('click',()=>{const on=$('#sidebar').classList.toggle('open');$('#mobileMenu').setAttribute('aria-expanded',String(on));});$('#closeMenu').addEventListener('click',()=>{$('#sidebar').classList.remove('open');$('#mobileMenu').setAttribute('aria-expanded','false');});
   document.addEventListener('click',e=>{if(window.innerWidth<=900&&!e.target.closest('#sidebar')&&!e.target.closest('#mobileMenu'))$('#sidebar').classList.remove('open');});
   $('#gameRatingStars')?.addEventListener('click',event=>{const button=event.target.closest('[data-rate-game]');if(button)submitGameRating(button.dataset.rateGame);});
-  document.addEventListener('keydown',e=>{if(!$('#adBlockGate').hidden){if(e.key==='Tab'){e.preventDefault();$('#adBlockRetry').focus();}if(e.key==='Escape')e.preventDefault();return;}if((e.key==='Enter'||e.key===' ')&&e.target.matches('[data-favorite-game]')){e.preventDefault();e.stopPropagation();toggleFavorite(e.target.dataset.favoriteGame);return;}if(e.key==='Escape'){closeProfileReward();closeDiamondPackCheckout();$('#modalBackdrop').hidden=true;if(!$('#gameOverlay').hidden)closeGamePreview();$('#sidebar').classList.remove('open');workspace.classList.remove('chat-open');mobileChatToggle.setAttribute('aria-expanded','false');mobileChatToggle.classList.remove('active');}},true);
+  document.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.matches('[data-favorite-game]')){e.preventDefault();e.stopPropagation();toggleFavorite(e.target.dataset.favoriteGame);return;}if(e.key==='Escape'){closeProfileReward();closeDiamondPackCheckout();$('#modalBackdrop').hidden=true;if(!$('#gameOverlay').hidden)closeGamePreview();$('#sidebar').classList.remove('open');workspace.classList.remove('chat-open');mobileChatToggle.setAttribute('aria-expanded','false');mobileChatToggle.classList.remove('active');}},true);
   // Hero cards enter softly; interactions remain fully usable when GSAP is unavailable.
   if(window.gsap&&!window.matchMedia('(prefers-reduced-motion: reduce)').matches){gsap.from('.promo-card',{opacity:0,y:14,duration:.55,stagger:.045,ease:'power2.out',delay:.12});gsap.from('.game-section',{opacity:0,y:10,duration:.45,stagger:.08,ease:'power2.out',delay:.25});}
   else if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('motion-fallback');}

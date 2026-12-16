@@ -851,31 +851,6 @@ body{background:#171a28}
 .refer-visual-image img{position:relative;z-index:1;display:block;width:100%;height:100%;object-fit:contain;transform:scale(1.15);filter:drop-shadow(0 8px 16px rgba(4,7,20,.22))}
 @container (max-width:650px){.refer-visual-image{height:auto;max-width:380px}}
 
-/* Ad-blocker access notice, shown only when the local ad-slot check is blocked. */
-.adblock-bait{position:fixed!important;left:-10000px!important;top:0!important;width:12px!important;height:12px!important;min-width:12px!important;min-height:12px!important;overflow:hidden!important;opacity:.01!important;pointer-events:none!important;z-index:-1!important}
-.adblock-gate{position:fixed;inset:0;z-index:10000;display:grid;place-items:center;overflow-y:auto;padding:24px;background:rgba(7,9,17,.86);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
-.adblock-gate[hidden]{display:none}
-.adblock-dialog{width:min(100%,480px);padding:30px;border:1px solid rgba(255,255,255,.12);border-radius:20px;background:radial-gradient(ellipse at 100% 0,rgba(100,49,232,.16),transparent 45%),linear-gradient(145deg,#232739,#191d2a);box-shadow:0 24px 80px rgba(0,0,0,.55);text-align:center;color:#f5f6fb}
-.adblock-mark{width:64px;height:64px;display:grid;place-items:center;margin:0 auto 14px;border:1px solid rgba(243,177,70,.2);border-radius:19px;background:rgba(224,151,43,.11);color:#f2b750}
-.adblock-mark svg{width:38px;height:38px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-.adblock-kicker{color:#a58bdf;font-size:10px;font-weight:800;letter-spacing:1.2px}
-.adblock-dialog h2{margin:8px 0 9px;font-size:26px;line-height:1.16;letter-spacing:-.7px}
-.adblock-dialog>p:not(.adblock-status):not(.adblock-privacy){max-width:390px;margin:0 auto;color:#b1b8c7;font-size:14px;line-height:1.6}
-.adblock-steps{display:grid;gap:8px;margin:20px 0 18px;text-align:left}
-.adblock-steps>div{display:flex;align-items:center;gap:12px;padding:12px 13px;border:1px solid rgba(255,255,255,.07);border-radius:11px;background:rgba(255,255,255,.025)}
-.adblock-steps>div>span{color:#8c75d5;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:10px;font-weight:800}
-.adblock-steps p{display:grid;gap:3px;margin:0}
-.adblock-steps b{font-size:12px;font-weight:750}
-.adblock-steps small{color:#929aac;font-size:11px;line-height:1.4}
-.adblock-recheck{width:100%;min-height:48px;display:flex;align-items:center;justify-content:center;gap:9px;padding:10px 14px;border:1px solid #36e585;border-radius:11px;background:linear-gradient(135deg,#20dc70,#12c25c);color:#082a19;font-size:13px;font-weight:800;box-shadow:0 7px 20px rgba(18,210,99,.17);transition:filter .18s,transform .18s}
-.adblock-recheck:hover{filter:brightness(1.06);transform:translateY(-1px)}
-.adblock-recheck:focus-visible{outline:3px solid #c0aaff;outline-offset:3px}
-.adblock-recheck svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-.adblock-status{min-height:18px;margin:11px 0 0;color:#8f99ac;font-size:11px;line-height:1.45}
-.adblock-privacy{margin:12px 0 0;color:#737e92;font-size:10px;line-height:1.5}
-@media(max-width:600px){.adblock-gate{padding:16px}.adblock-dialog{padding:24px 18px;border-radius:17px}.adblock-dialog h2{font-size:23px}.adblock-mark{width:58px;height:58px;border-radius:17px}.adblock-steps{margin:17px 0 15px}}
-@media(prefers-reduced-motion:reduce){.adblock-recheck{transition:none}}
-
 /* Refer & Earn — reuse the site's navy, violet, green and coin-gold palette. */
 .refer-view {
   --refer-panel: #202435;
